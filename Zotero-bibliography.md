@@ -5,7 +5,7 @@ The bibliography began as a card index in the 1890s which was continued until 20
 
 Bibliographical information on the cards is often incomplete. For example, a card might cite a journal article only by journal title, volume, and page, without supplying the author or article title. As a result several records in Zotero are also incomplete, although there should always be sufficient information to locate a reference. For similar reasons there are a number of duplicate records in the bibliography, although we are working hard to reduce these.
 
-The bibliography is not comprehensive. It has been primarily compiled from (1) from the indexes of new books selected for potential inclusion on the open shelves of the Rare Books and Manuscripts Reading Room; (2) from offprints sent to the Library by authors who reproduce or cite its manuscripts in their publications. Bibliographical surveys, such as that published in the journal _Scriptorium_, have been used on occasion but not systematically. 
+The bibliography is not comprehensive. It has been primarily compiled (1) from the indexes of new books selected for potential inclusion on the open shelves of the Rare Books and Manuscripts Reading Room; (2) from offprints sent to the Library by authors who reproduce or cite its manuscripts in their publications. Bibliographical surveys, such as that published in the journal _Scriptorium_, have been used on occasion but not systematically. 
 
 The focus of the bibliography is the Bodleian Library's medieval Western manuscripts, but there are a number of references to Oxford college manuscripts and to post-medieval Western manuscripts in the Bodleian. 
 
