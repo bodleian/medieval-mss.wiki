@@ -21,7 +21,7 @@ Most of the bibliographical fields will be familiar, but the following needs exp
 
 **Loc. In Archive**. This field refers to a two series of box files kept in the Weston Gallery. (1) **Refs** : this series contains mostly offprints of articles, but also some newspaper clippings and unpublished notes. The series is cited by folder and item number, e.g. Refs. CXLI.1 = folder CXLI, item 1. (2) **Letters about Bodleian Manuscripts** : this series contains unpublished letters sent to the library about particular manuscripts. Within each file the letters are stored in alphabetical sequence of shelfmark. The series is cited by folder number.  
 
-The Notes attachments contain details of which page(s) refer to particular manuscript(s). (There may be several Notes: this occurs when duplicate records are merged). 
+The Notes attachments contain details of which page(s) refer to particular manuscript(s). (There may be several Notes: this occurs when duplicate records are merged.) 
 
 ## Contributing to the bibliography
 
@@ -32,7 +32,7 @@ If you have a Zotero account, you can also contribute directly to the bibliograp
 - Go to the [group page](https://www.zotero.org/groups/2194760/bodleianwmss-public) and join.
 - Sync Zotero standalone: bodleianwmss-public should appear in your group libraries.
 - Create a collection (if one does not already exist) whose name consists of the year and month, e.g. '2018-6'.
-- In that collection create a record for your item. Be sure to include the manuscript shelfmark(s) as tag(s), and that - the spelling of the shelfmark(s) (including punctuation and spaces) matches exactly the form used in the online - catalogue. If you can include a note specifying which page(s) relate to which manuscript(s), that would be very helpful. 
+- In that collection create a record for your item. Be sure to include the manuscript shelfmark(s) as tag(s), and that the spelling of the shelfmark(s) (including punctuation and spaces) matches exactly the form used in the online catalogue. If you can include a note specifying which page(s) relate to which manuscript(s), that would be very helpful. 
 - That's it! The record won't immediately be visible in the main Bodleian bibliography, but on a regular basis items - will be copied from the public group library into the main library, so your contribution should be visible very soon.
 
 
