@@ -33,7 +33,7 @@ If you have a Zotero account, you can also contribute directly to the bibliograp
 - Sync Zotero standalone: bodleianwmss-public should appear in your group libraries.
 - Create a collection (if one does not already exist) whose name consists of the year and month, e.g. '2018-6'.
 - In that collection create a record for your item. Be sure to include the manuscript shelfmark(s) as tag(s), and that the spelling of the shelfmark(s) (including punctuation and spaces) matches exactly the form used in the online catalogue. If you can include a note specifying which page(s) relate to which manuscript(s), that would be very helpful. 
-- That's it! The record won't immediately be visible in the main Bodleian bibliography, but on a regular basis items - will be copied from the public group library into the main library, so your contribution should be visible very soon.
+- That's it! The record won't immediately be visible in the main Bodleian bibliography, but on a regular basis items will be copied from the public group library into the main library, so your contribution should be visible very soon.
 
 
 
