@@ -1,0 +1,1 @@
+Full (draft) encoding guidelines can be found here. This page is intended as a high-level overview for cataloguers unfamiliar with TEI.
