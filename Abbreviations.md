@@ -8,6 +8,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | CPG | | M. Geerard [et al.], _Clavis patrum Graecorum_, 2nd ed., 6 vols. (Turnhout, 1974-1987) |
 | CPL | | E. Dekkers and E. Gaar, _Clavis patrum Latinorum_, 3rd ed. (Turnhout, 1995) |
 | DIMEV  | | The Digital Index of Middle English Verse [http://www.dimev.net/] |
+| Lambert | | B. Lambert, _Bibliotheca Hieronymiana manuscripta. La tradition manuscrite des œuvres de Saint Jérôme_ (1969-1972) |
 | Stegmüller | _Sent._ | F. Stegmüller, _Repertorium commentariorum in Sententias Petri Lombardi_, 2 vols. (Würzburg, 1947); supplement by V. Doucet, Quaracchi, 1954 |
 | Stegmüller |  | F. Stegmüller, _Repertorium Biblicum Medii Aevi_, 11 vols. (Madrid, 1940 [recte 1950] - 1980) [vols. 8-11 by V. Reinhardt] [online: http://www.repbib.uni-trier.de/cgi-bin/rebihome.tcl] |
 | Thorndike/Kibre = TK | | L. Thorndike and P. Kibre, _A catalogue of incipits of mediaeval scientific writings in Latin_, 2nd ed (London, 1963) [online: http://hdl.handle.net/2027/heb.31355] |
