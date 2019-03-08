@@ -8,9 +8,17 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | CPG | | M. Geerard [et al.], _Clavis patrum Graecorum_, 2nd ed., 6 vols. (Turnhout, 1974-1987) |
 | CPL | | E. Dekkers and E. Gaar, _Clavis patrum Latinorum_, 3rd ed. (Turnhout, 1995) |
 | DIMEV  | | The Digital Index of Middle English Verse [http://www.dimev.net/] |
+| Emden | BRUC | A. B. Emden, _A Biographical Register of the University of Cambridge to A.D. 1500, 3 vols. (1963) |
+| Emden | BRUO | A. B. Emden, _A Biographical Register of the University of Oxford to A.D. 1500, 3 vols. (1957-9) |
+| ICO | | _Ioannis Chrysostomi Opera Omnia_, ed. S. Gelenius (Basel, 1547)
 | IMPEP | | R.E. Lewis, N.F. Blake, and A.S.G. Edwards, _The Index of Printed Middle English Prose_ (1985) |
 | Lambert | | B. Lambert, _Bibliotheca Hieronymiana manuscripta. La tradition manuscrite des œuvres de Saint Jérôme_ (1969-1972) |
+| PG | | Patrologia Graeca | 
+| PL | | Patrologia Latina |
+| SAO | | _Sancti Anselmi Opera_, ed. F. S. Schmitt, 6 vols in 2, 1968 |
+| SBO | | _Sancti Bernardi Opera_, ed. J. Leclerq, C. H. Talbot, H. M. Rochais, 8 vols. (1957-77) |
+| SChr | | Sources chrétiennes (Paris, 1941-) |
 | Stegmüller | _Sent._ | F. Stegmüller, _Repertorium commentariorum in Sententias Petri Lombardi_, 2 vols. (Würzburg, 1947); supplement by V. Doucet, Quaracchi, 1954 |
 | Stegmüller |  | F. Stegmüller, _Repertorium Biblicum Medii Aevi_, 11 vols. (Madrid, 1940 [recte 1950] - 1980) [vols. 8-11 by V. Reinhardt] [online: http://www.repbib.uni-trier.de/cgi-bin/rebihome.tcl] |
-| Thorndike/Kibre = TK | | L. Thorndike and P. Kibre, _A catalogue of incipits of mediaeval scientific writings in Latin_, 2nd ed (London, 1963) [online: http://hdl.handle.net/2027/heb.31355] |
+| Thorndike/Kibre = TK = TKI | | L. Thorndike and P. Kibre, _A catalogue of incipits of mediaeval scientific writings in Latin_, 2nd ed (London, 1963) [online: http://hdl.handle.net/2027/heb.31355] |
 | Walther = WIC| | H. Walther, _Initia carminum ac versuum Medii Aevi posterioris Latinorum_ (Göttingen, 1959; suppl. 1969) |
