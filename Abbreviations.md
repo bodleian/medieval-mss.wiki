@@ -13,6 +13,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | ICO | | _Ioannis Chrysostomi Opera Omnia_, ed. S. Gelenius (Basel, 1547)
 | IMPEP | | R.E. Lewis, N.F. Blake, and A.S.G. Edwards, _The Index of Printed Middle English Prose_ (1985) |
 | Lambert | | B. Lambert, _Bibliotheca Hieronymiana manuscripta. La tradition manuscrite des œuvres de Saint Jérôme_ (1969-1972) |
+| Lapidge & Sharpe | | Michael Lapidge and Richard Sharpe, _A bibliography of Celtic-Latin literature 400-1200_ (Dublin, 1985) |
 | PG | | Patrologia Graeca | 
 | PL | | Patrologia Latina |
 | SAO | | _Sancti Anselmi Opera_, ed. F. S. Schmitt, 6 vols in 2, 1968 |
