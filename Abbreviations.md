@@ -10,6 +10,8 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | DIMEV  | | The Digital Index of Middle English Verse [http://www.dimev.net/] |
 | Emden | BRUC | A. B. Emden, _A Biographical Register of the University of Cambridge to A.D. 1500, 3 vols. (1963) |
 | Emden | BRUO | A. B. Emden, _A Biographical Register of the University of Oxford to A.D. 1500, 3 vols. (1957-9) |
+| Glorieux | Arts. | P. Glorieux, _La Faculté des arts et ses maîtres au XIIIe siècle_ (Paris, 1971) |
+| Glorieux | Théol. | P. Glorieux, _Répertoire des maîtres en théologie de Paris au XIIIe siècle_, 2 vols. (Paris, 1933-4) |
 | ICO | | _Ioannis Chrysostomi Opera Omnia_, ed. S. Gelenius (Basel, 1547) |
 | IMEV, IMEV(S), NIMEV | | _The Index of Middle English Verse_ (1943), _Supplement_ (1965), _A New Index of Middle English Verse_ (2005) |
 | IPMEP | | R.E. Lewis, N.F. Blake, and A.S.G. Edwards, _The Index of Printed Middle English Prose_ (1985) |
