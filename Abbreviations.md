@@ -10,7 +10,8 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | DIMEV  | | The Digital Index of Middle English Verse [http://www.dimev.net/] |
 | Emden | BRUC | A. B. Emden, _A Biographical Register of the University of Cambridge to A.D. 1500, 3 vols. (1963) |
 | Emden | BRUO | A. B. Emden, _A Biographical Register of the University of Oxford to A.D. 1500, 3 vols. (1957-9) |
-| ICO | | _Ioannis Chrysostomi Opera Omnia_, ed. S. Gelenius (Basel, 1547)
+| ICO | | _Ioannis Chrysostomi Opera Omnia_, ed. S. Gelenius (Basel, 1547) |
+| IMEV, IMEV(S), NIMEV | | _The Index of Middle English Verse_ (1943), _Supplement_ (1965), _A New Index of Middle English Verse_ (2005) |
 | IPMEP | | R.E. Lewis, N.F. Blake, and A.S.G. Edwards, _The Index of Printed Middle English Prose_ (1985) |
 | Lambert | | B. Lambert, _Bibliotheca Hieronymiana manuscripta. La tradition manuscrite des œuvres de Saint Jérôme_ (1969-1972) |
 | Lapidge & Sharpe | | Michael Lapidge and Richard Sharpe, _A bibliography of Celtic-Latin literature 400-1200_ (Dublin, 1985) |
