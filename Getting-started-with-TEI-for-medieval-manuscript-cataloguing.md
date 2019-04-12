@@ -107,7 +107,8 @@ The `<physDesc>` element contains the physical description of the manuscript. It
                      </supportDesc>
 ```
 
-`<layoutDesc>` describes the layout or mise-en-page in a series of `<layout>` elements.
+
+`<objectDesc>` also contains the `<layoutDesc>` element, describes the layout or mise-en-page in a series of `<layout>` elements.
 
 ```
                     <layoutDesc>
