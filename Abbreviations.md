@@ -24,6 +24,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | SAO | | _Sancti Anselmi Opera_, ed. F. S. Schmitt, 6 vols in 2, 1968 |
 | SBO | | _Sancti Bernardi Opera_, ed. J. Leclerq, C. H. Talbot, H. M. Rochais, 8 vols. (1957-77) |
 | SChr | | Sources chrétiennes (Paris, 1941-) |
+| Sharpe | _Handlist_ | R. Sharpe, _A Handlist of the Latin Writers of Great Britain and Ireland before 1540_ (Turnhout, 1997); ‘Additions and Corrections (1997-2001)’, _Publications of the Journal of Medieval Latin_ 1 (2001), 913-44 |
 | Stegmüller | _Sent._ | F. Stegmüller, _Repertorium commentariorum in Sententias Petri Lombardi_, 2 vols. (Würzburg, 1947); supplement by V. Doucet, Quaracchi, 1954 |
 | Stegmüller |  | F. Stegmüller, _Repertorium Biblicum Medii Aevi_, 11 vols. (Madrid, 1940 [recte 1950] - 1980) [vols. 8-11 by V. Reinhardt] [online: http://www.repbib.uni-trier.de/cgi-bin/rebihome.tcl] |
 | Thorndike/Kibre = TK = TKI | | L. Thorndike and P. Kibre, _A catalogue of incipits of mediaeval scientific writings in Latin_, 2nd ed (London, 1963) [online: http://hdl.handle.net/2027/heb.31355] |
