@@ -7,11 +7,13 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | CMBLC | | Corpus of British Medieval Library Catalogues |
 | CPG | | M. Geerard [et al.], _Clavis patrum Graecorum_, 2nd ed., 6 vols. (Turnhout, 1974-1987) |
 | CPL | | E. Dekkers and E. Gaar, _Clavis patrum Latinorum_, 3rd ed. (Turnhout, 1995) |
+| Dean & Boulton | | Ruth J. Dean and Maureen B.M. Boulton, _Anglo-Norman literature : a guide to texts and manuscripts_ (London, 1999) | 
 | DIMEV  | | The Digital Index of Middle English Verse [http://www.dimev.net/] |
 | Emden | BRUC | A. B. Emden, _A Biographical Register of the University of Cambridge to A.D. 1500, 3 vols. (1963) |
 | Emden | BRUO | A. B. Emden, _A Biographical Register of the University of Oxford to A.D. 1500, 3 vols. (1957-9) |
 | Glorieux | Arts. | P. Glorieux, _La Faculté des arts et ses maîtres au XIIIe siècle_ (Paris, 1971) |
 | Glorieux | Théol. | P. Glorieux, _Répertoire des maîtres en théologie de Paris au XIIIe siècle_, 2 vols. (Paris, 1933-4) |
+| Grégoire | | R. Grégoire, _Homéliaires liturgiques médiévaux : analyse de manuscrits_ (Spoleto, 1980) |
 | ICO | | _Ioannis Chrysostomi Opera Omnia_, ed. S. Gelenius (Basel, 1547) |
 | IMEV, IMEV(S), NIMEV | | _The Index of Middle English Verse_ (1943), _Supplement_ (1965), _A New Index of Middle English Verse_ (2005) |
 | IPMEP | | R.E. Lewis, N.F. Blake, and A.S.G. Edwards, _The Index of Printed Middle English Prose_ (1985) |
