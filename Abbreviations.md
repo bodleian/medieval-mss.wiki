@@ -14,6 +14,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Glorieux | Arts. | P. Glorieux, _La Faculté des arts et ses maîtres au XIIIe siècle_ (Paris, 1971) |
 | Glorieux | Théol. | P. Glorieux, _Répertoire des maîtres en théologie de Paris au XIIIe siècle_, 2 vols. (Paris, 1933-4) |
 | Grégoire | | R. Grégoire, _Homéliaires liturgiques médiévaux : analyse de manuscrits_ (Spoleto, 1980) |
+| Hutter | | I. Hutter, _Corpus der byzantinischen Miniaturenhandschriften_ (1977-1997) |
 | ICO | | _Ioannis Chrysostomi Opera Omnia_, ed. S. Gelenius (Basel, 1547) |
 | IMEV, IMEV(S), NIMEV | | _The Index of Middle English Verse_ (1943), _Supplement_ (1965), _A New Index of Middle English Verse_ (2005) |
 | IPMEP | | R.E. Lewis, N.F. Blake, and A.S.G. Edwards, _The Index of Printed Middle English Prose_ (1985) |
