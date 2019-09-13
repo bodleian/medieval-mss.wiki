@@ -1,4 +1,4 @@
-Full (draft) encoding guidelines can be found [here](https://bodleian.github.io/consolidated-tei-schema/msdesc.html). This page is intended as a high-level overview for cataloguers unfamiliar with TEI.
+Full (draft) encoding guidelines can be found [here](https://msdesc.github.io/consolidated-tei-schema/msdesc.html). This page is intended as a high-level overview for cataloguers unfamiliar with TEI.
 
 TEI has the same aim as a printed catalogue - to present information about the manuscript in a structured and consistent manner and to make that information discoverable. The different parts of a printed catalogue entry are typically indicated by labels and/or typographical clues (font size, italic, whitespace, etc.). The different parts of a TEI entry are indicated using **elements** and **attributes**. The entries of a printed catalogue are made discoverable via indices and tables; the entries in a TEI catalogue are made discoverable by processing the elements and attributes to create electronic indices.
 
