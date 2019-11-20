@@ -4,6 +4,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | --- | --- | --- |
 | BHG | | _Bibliotheca hagiographica Graeca_, 3rd ed., 3 vols. (Brussels, 1957) |
 | BHL | | _Bibliotheca hagiographica latina_, 2 vols. (Brussels, 1898-1901); suppl. Brussels, 1986 |
+| Chevalier | RH, Rep. Hymn. | U. Chevalier, _Repertorium hymnologicum_, 6 vols (Louvain, 1892-1921) |
 | CMBLC | | Corpus of British Medieval Library Catalogues |
 | CPG | | M. Geerard [et al.], _Clavis patrum Graecorum_, 2nd ed., 6 vols. (Turnhout, 1974-1987) |
 | CPL | | E. Dekkers and E. Gaar, _Clavis patrum Latinorum_, 3rd ed. (Turnhout, 1995) |
