@@ -2,10 +2,29 @@ This table provides a key to the most commonly used abbreviations in the catalog
 
 | Abbreviation | Abbreviation | Full reference | 
 | --- | --- | --- |
+| <i>Acta Sanctorum</i> | | J. Bollandus, <i>Acta sanctorum quotquot toto orbe coluntur</i> … (Antwerp, 1643– ) |
+| <i>AHDLMA</i> | | <i>Archives d’histoire doctrinale et littéraire du moyen âge,</i> 1– (Paris, 1926– ) |
+| <i>AL</i> | | <i>Aristoteles Latinus: Codices,</i> ed. G. Lacombe <i>et al.,</i> i (Rome, 1939), ii (Cambridge, 1955), Supplementa altera (Bruges, Paris, 1961) |
+| Alexander and Temple | | J.J.G. Alexander and E. Temple, <i>Illuminated Manuscripts in Oxford College Libraries, the University Archives and the Taylor Institution</i> (Oxford, 1985) |
+| <i>AO</i> | | J. Foster, <i>Alumni Oxonienses, early series,</i> 4 vols. (Oxford, 1891–2) |
+| Bale, <i>Index</i> | | John Bale, <i>Index Britanniae scriptorum: John Bale’s Index of British and Other Writers,</i> ed. R. L. Poole and M. Bateson (Oxford, 1902), repr. with an introduction by C. Brett and J. P. Carley (Cambridge, 1990) |
 | BHG | | _Bibliotheca hagiographica Graeca_, 3rd ed., 3 vols. (Brussels, 1957) |
 | BHL | | _Bibliotheca hagiographica latina_, 2 vols. (Brussels, 1898-1901); suppl. Brussels, 1986 |
+| Bloomfield | | M. W. Bloomfield <i>et al., Incipits of Latin Works on the Vices and Virtues, 1100–1500 A. D.</i> (Cambridge, Mass., 1979) |
+| <i>BLR</i> | | <i>Bodleian Library Record,</i> 1– (Oxford, 1939– ) |
+| <i>BMC</i> | | British Museum, <i>Catalogue of Books Printed in the Fifteenth Century now in the British Museum,</i> 12 vols. (London, 1908–85) |
+| Boase<sup>1</sup> | | C. W. Boase, <i>Register of the Rectors and Fellows … of Exeter College Oxford with Illustrative Documents and a History of the College,</i> 2 vols. (Oxford, 1879, 1894) |
+| Boase<sup>2</sup> | | C. W. Boase, <i>Registrum collegii Exoniensis</i> …, new edn., OHS, 27 (Oxford, 1894) |
+| <i>BRUC</i> | | A. B. Emden, <i>A Biographical Register of the University of Cambridge to 1500</i> (Cambridge, 1963) |
+| <i>BRUO</i> | | A. B. Emden, <i>A Biographical Register of the University of Oxford to A. D. 1500</i> (Oxford, 1957–9) |
+|<i>BRUO 1501–1540</i> | | A. B. Emden, <i>A Biographical Register of the University of Oxford A.D. 1501 to 1540,</i> 3 vols. (Oxford, 1974) |
+| Bursill-Hall, <i>Census</i> | | G. L. Bursill-Hall, <i>A Census of Medieval Latin Grammatical Manuscripts</i> (Stuttgart, 1981) |
+| CBMLC | | Corpus of British Medieval Library Catalogues |
+| CCCM | | Corpus Christianorum, Continuatio Medievalis |
+| CCSL | | Corpus Christianorum, Series Latina |
 | Chevalier | RH, Rep. Hymn. | U. Chevalier, _Repertorium hymnologicum_, 6 vols (Louvain, 1892-1921) |
-| CMBLC | | Corpus of British Medieval Library Catalogues |
+| <i>CIC</i> | | <i>Corpus iuris civilis, i: Institutiones, Digesta,</i> ed. P. Krueger and Th. Mommsen (Berlin, 1870, repr. 1954); <i>ii: Codex Justinianus,</i> ed. P. Krueger (Berlin, 1892) |
+| <i>CMA</i> | | (E. Bernard), <i>Catalogi scriptorum Angliae et Hiberniae</i> (Oxford, 1697) |
 | CPG | | M. Geerard [et al.], _Clavis patrum Graecorum_, 2nd ed., 6 vols. (Turnhout, 1974-1987) |
 | CPL | | E. Dekkers and E. Gaar, _Clavis patrum Latinorum_, 3rd ed. (Turnhout, 1995) |
 | Dean & Boulton | | Ruth J. Dean and Maureen B.M. Boulton, _Anglo-Norman literature : a guide to texts and manuscripts_ (London, 1999) | 
@@ -23,6 +42,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Kaeppeli | | T. Kaeppeli, _Scriptores Ordinis Praedicatorum Medii Aevi_, 4 vols. (Rome, 1970-1993) | 
 | Lambert | | B. Lambert, _Bibliotheca Hieronymiana manuscripta. La tradition manuscrite des œuvres de Saint Jérôme_ (1969-1972) |
 | Lapidge & Sharpe | | Michael Lapidge and Richard Sharpe, _A bibliography of Celtic-Latin literature 400-1200_ (Dublin, 1985) |
+| P&A | | Otto Pächt and J. J. G. Alexander, <i>Illuminated Manuscripts in the Bodleian Library Oxford</i>, 3 vols. (1966-1973); concordance and supplement by B. Barker-Benfield, 1974 |
 | PG | | Patrologia Graeca | 
 | PL | | Patrologia Latina |
 | SAO | | _Sancti Anselmi Opera_, ed. F. S. Schmitt, 6 vols in 2, 1968 |
