@@ -1,3 +1,76 @@
+## College catalogues
+
+The original editorial conventions of the college catalogues are reproduced below as they appeared in the print editions.
+
+### Christ Church
+
+The Format of the Descriptions
+
+Each of the descriptions follows a set outline.  This consists of the following parts:
+
+1.  A header, which gives (i) the shelfmark, (ii) the place of production and date, (iii) a short title. In dating the books, the customary conventions established by Neil Ker, as outlined at MMBL, 2:vii, are adopted. Years are given in Arabic numerals when the date or date range of a manuscript is known, with ‘–’ in a date range signifying that the construction occurred over that period, while ‘x’ signifies that the years given are the outer possible limits for production. 
+
+2.  A paragraph of physical description, including, in order, the material, number of folios, dimensions (page and writing area), format and number of lines to the page, page pricking and ruling, style of the hand, and type of punctuation. Material is distinguished between parchment (with disposition signified, using FSOS where flesh is at the outside of the quire and HSOS where hair is) and paper (with note on any watermarks visible). In recording the folios, flyleaves are numbered in Roman numerals, leaves of the main body in arabic numerals (with the numbering of the foliation in the manuscript given in parantheses when there is a divergence from what is actually present). Dimensions are measured to the millimetre, with the caveat that the dimensions of writing area and, a fortiori, page size are always liable to some variation; variation is noted only when it is substantial. With regard to format, all books before s. xiiimed are above top line, and all after that period below top line, unless explicitly stated. A further paragraph follows when the manuscript has previously received a detailed description or when scholarly attention has been given to the scribe(s). Last in this section is a record of the ‘2o fo’, the first word (or phrase) of the second leaf of the first item (where this is not fol. 2, a number in parantheses identifies the leaf cited).  
+
+In the case of composite books, this section includes only the overall dimensions. Each component manuscript (given an Arabic number) has an opening paragraph giving the details of folios, layout and script.
+
+3.  A paragraph (or extended series of them) which indicates and identifies the CONTENTS. Each item is numbered (blank leaves are listed but unnumbered) and each entry opens with an inclusive foliation; an unqualified folio number is always to be understood as recto. In bicolumnar format, the columns are distinguished by superscript a and b. Immediately following the foliation is a brief transcription of the title (if present), the incipit and explicit. In the transcriptions, square brackets indicate editorial interventions; italics are used to signify rubricated text; [sic] is used sparingly, only for the most egregious mistakes. Abbreviations are silently expanded; the abbreviated nomen sacrum, xps, is expanded as ‘cristus’ (cf. P. Chaplais, ‘The spelling of Christ’s name in medieval Anglo-Latin: ‘christus’ or ‘cristus’?’, Journal of the Society of Archivists, viii (1987), pp. 261-80).
+
+The textual material is followed, for each item, by an interpretative paragraph identifying author, text and any modern edition. At this point, elements specific to our copy are noted. 
+
+Texts which were not part of the original construction of the manuscript but have been inserted after the campaign of production are not at the end of the list of contents, as ‘added texts’, each being given in sequence a letter of the alphabet. 
+ 
+4.  A paragraph specifying the COLLATION. This is described using the standard ‘Bradshaw’ formula as refined by Neil Ker (Catalogue of Manuscripts containing Anglo-Saxon (Oxford, 1957), xxii, reprinted at MMBL, 3:vii), with the presentational difference that all irregularities to a quire are placed in brackets after the basic structure is specified. A single vertical line signifies the end of a production unit. This section also notes the presence of signatures and catchwords.
+
+5.  A paragraph describing the TEXTUAL PRESENTATION AND DECORATION. The terminology used is, where appropriate, based on the glossary provided by Kathleen L. Scott, Dated and Datable English Manuscript Borders c. 1395-1499 (London, 2002), 121-25. In addition, the term ‘lombard’ is used to signify the style initial customary in manuscript from s. xiii in., usually blue, often alternating red and blue, customarily with flourishing in a contrasting colour.
+
+6.  For manuscripts in the English vernacular, where appropriate, a paragraph describing the SCRIBAL DIALECT.
+
+7.  A paragraph describing the BINDING, and all its furniture. Reference is made to the methods of chaining as described by Watson, All Souls, xxii, so that:
+
+Watson position 1 = staple, back over
+
+Watson position 2 = vertical strip of metal, foot front cover
+
+Watson position 3 = horizontal staple, foot front cover 
+
+Watson position 4 = horizontal strip of metal, side of front cover near foot
+
+Watson position 5 = horizontal strip of metal, side of back cover near foot
+
+Watson position 6 = horizontal strip of metal, side of front cover near head
+
+Watson position 7 = horizontal strip of metal, side of back over near head  
+
+A second paragraph follows when information can be discerned about any previous binding or when external evidence exists providing further details about the present binding.
+
+8.  A paragraph (or series of them) indicating the evidence for PROVENANCE. In this section internal and external evidence of use and ownership is gathered in chronological order, ending with any signs of its place in the ChCh collection.
+
+Abbreviations commonly used in the descriptions
+
+FSOS		The vellum in each quire has been folded with the flesh-side outside
+
+HSOS		The vellum in each quire has been folded with the hair-side outside
+
+Conventions in transcriptions
+
+( )		indicates letters supplied to correct an obvious scribal lapsus calami, most typically the result of a failure to supply a mark of abbreviation when one was appropriate
+
+^ ^		indicates interlinear additions
+
+\  /		indicates marginal additions 
+
+<  >		indicates materials expunged or cancelled; if still legible, the letters placed within the brackets; if now illegible, a point for each letter space is noted. 
+
+[  ]		signifies editorial interventions, including indicating capitals supplied for unfilled spaces at initia, whether or not a guide letter is present
+
+¦¦		indicates a textual break through loss of leaves
+
+|		indicates a line break (used to demonstrate separation of titles from text, and in transcribing verse)
+
+
+
+
 ### Exeter College
 
 FORM OF ENTRY
@@ -59,3 +132,56 @@ Hair side Outside: in folding, this indicates that quires of membrane are arrang
 In a page or folio reference a or b indicates left or right columns respectively, and a second number, following an oblique stroke, is the line number, e.g. fol. 217<sup>rb</sup>/14. Line numbers are given only when their absence would make reference difficult.
 
 In quoting from manuscripts, the original spelling has been retained. Original punctuation has been simplified by representing the punctus versus and punctus elevatus by a full stop and silently supplying missing stops. Italic type indicates rubrics or, occasionally, headings in a colour other than red.
+
+### Merton College
+
+
+Conventions
+
+(a) Physical description:
+Unless otherwise stated, leaves of manuscripts are of membrane (called 'parchment' where there is a need to mention it).
+
+Measurements of leaf-size are normally followed by dimensions of written space in brackets, taken from the (innermost) bounding lines.  Both sets of measurements are rounded to the nearest 0 or 5.
+
+Leaves are described, where necessary, as having been 'trimmed' in the first instance, 'retrimmed' if further cut down at a later date.
+
+A folio-number not otherwise qualified refers to the recto.  After a folio-number, r and v denote recto and verso, a and b columns.
+
+Terminology used to describe script is largely that of T. J. Brown, as presented in M. Brown, _A Guide to Western Historical Scripts from Antiquity to 1600_ (London, The British Library, 1990).
+
+'Impf.' ('imperfect') means that text is missing due to damaged or missing leaves; 'unfinished' means that the scribe broke off the text; 'canc.' ('cancelled') refers to leaves excised, arguably at the time the book was manufactured, probably or certainly without loss of text; leaves lost or excised at a later date are described as 'lacking'; 'mutil.' ('mutilated) means that text is largely or completely illegible due to physical damage.
+
+'Quire-signatures of the usual late medieval form' refers to the use of serial letter and number (a. i etc.), usually at the foot of the recto of leaves in the first half of each quire.
+
+'Arabesque initials' denote the typical unhistoriated coloured initials common in English MSS of s. xii, as described by J. J. G. Alexander, 'Scribes as Artists', in _Medieval Scribes, Manuscripts and Libraries_, p. 90 seq.
+
+‘Channel-style’ initials denote those Anglo-French initials common in MSS (especially glossed books) of s. xii-xiii, described by W. Cahn, ‘St Albans and the Channel Style in England’, in _The Year 1200_ (New York, Metropolitan Museum, 1970), pp. 186-211, and C. F. R. De Hamel, _Glossed Books of the Bible and the Origins of the Paris Booktrade_ (Woodbridge, 1984), ch. 4.
+
+'Champe' initials' describe the conventional small initials, in gold, on pink and blue backgrounds with white tracery, found in MSS of s. xiv-xv: J. J. G. Alexander, _Medieval Illuminators and their Methods of Work_ (New Haven and London, 1992), p. 26 and pl. 39.
+
+(c) Contents:
+Works are first identified by name of author capitalized and title italicized, representing the standard modern attribution and form.  Authors and titles in inverted commas are as found in the MS.  These are always provided if present.
+
+Normally incipits and explicits are provided, standard formulae such as 'f(ratres) d(ilectissimi)/k(arissimi)', 'd(omini) r(euerendissimi)', 'D(ominus) I(esus) C(hristus)' being abbreviated, pious formulae at the beginning and end of sermons &c. curtailed.  In the case of the very numerous sermons, Schneyer numbers are cited, where available, in lieu of incipit and explicit.  References to other manuscript copies, citing art. numbers, are taken from Schneyer.
+
+[ ] = illegible
+
+() = expanded or supplied
+
+<> = omitted
+
+(d) Special Merton features:
+
+Bindings:
+
+‘standard Merton s. xvii’: as described above, p. 000.
+
+Chaining:
+‘marks of the large iron chain-staple’.  See above, p. 000: two pairs of holes in a straight line, associated with rust stains; usually situated near the foot of the rear board.
+
+‘marks of the large brass chain-staple’.  Of the same form and in the same position, but associated with verdigris.
+
+‘marks of the iron chain-staple of usual form’.  Two holes arranged vertically, and corresponding rectangular stain or impression, at the foot usually of the rear board.
+
+‘chained from the usual position’ refers to the chaining found on the bindings of s. xvii, of brass, from near the head of the rear foredge.
+
