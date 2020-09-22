@@ -33,11 +33,13 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Emden | BRUO | A. B. Emden, _A Biographical Register of the University of Oxford to A.D. 1500, 3 vols. (1957-9) |
 | Glorieux | Arts. | P. Glorieux, _La Faculté des arts et ses maîtres au XIIIe siècle_ (Paris, 1971) |
 | Glorieux | Théol. | P. Glorieux, _Répertoire des maîtres en théologie de Paris au XIIIe siècle_, 2 vols. (Paris, 1933-4) |
+| GW | | Gesamtkatalog der Wiegendrucke (https://www.gesamtkatalogderwiegendrucke.de/) |
 | Grégoire | | R. Grégoire, _Homéliaires liturgiques médiévaux : analyse de manuscrits_ (Spoleto, 1980) |
 | Hutter | | I. Hutter, _Corpus der byzantinischen Miniaturenhandschriften_ (1977-1997) |
 | ICO | | _Ioannis Chrysostomi Opera Omnia_, ed. S. Gelenius (Basel, 1547) |
 | IMEV, IMEV(S), NIMEV | | _The Index of Middle English Verse_ (1943), _Supplement_ (1965), _A New Index of Middle English Verse_ (2005) |
 | IPMEP | | R.E. Lewis, N.F. Blake, and A.S.G. Edwards, _The Index of Printed Middle English Prose_ (1985) |
+| ISTC | |  Incunabula Short Title Catalogue (https://data.cerl.org/istc/_search) |
 | Jaffé | | P. Jaffé, _Regesta pontificum Romanorum : ab condita ecclesia ad annum post Christum natum MCXCVIII_, 3rd ed., 3 vols (2016-) | 
 | Kaeppeli | | T. Kaeppeli, _Scriptores Ordinis Praedicatorum Medii Aevi_, 4 vols. (Rome, 1970-1993) | 
 | Lambert | | B. Lambert, _Bibliotheca Hieronymiana manuscripta. La tradition manuscrite des œuvres de Saint Jérôme_ (1969-1972) |
@@ -53,5 +55,6 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Stegmüller | _Sent._ | F. Stegmüller, _Repertorium commentariorum in Sententias Petri Lombardi_, 2 vols. (Würzburg, 1947); supplement by V. Doucet, Quaracchi, 1954 |
 | Stegmüller |  | F. Stegmüller, _Repertorium Biblicum Medii Aevi_, 11 vols. (Madrid, 1940 [recte 1950] - 1980) [vols. 8-11 by V. Reinhardt] [online: http://www.repbib.uni-trier.de/cgi-bin/rebihome.tcl] |
 | Thorndike/Kibre = TK = TKI | | L. Thorndike and P. Kibre, _A catalogue of incipits of mediaeval scientific writings in Latin_, 2nd ed (London, 1963) [online: http://hdl.handle.net/2027/heb.31355] |
+| VD16 | | Verzeichnis der im deutschen Sprachbereich erschienenen Drucke des 16. Jahrhunderts (https://www.bsb-muenchen.de/sammlungen/historische-drucke/recherche/vd-16/) |
 | Walther = WIC| | H. Walther, _Initia carminum ac versuum Medii Aevi posterioris Latinorum_ (Göttingen, 1959; suppl. 1969) |
 | Zumkeller | | A. Zumkeller, _Manuskripte von Werken der Autoren des Augustiner-Eremitenordens in mitteleuropäischen Bibliotheken_ (1966) |
