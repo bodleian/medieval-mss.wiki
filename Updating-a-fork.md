@@ -2,9 +2,10 @@ If you have via a fork of this repository, and need to update it, you can use on
 
 Using the command line:
    1. `git remote add upstream git@github.com:bodleian/medieval-mss.git`
-   2. `git checkout master`
-   3. `git pull upstream master`
-   4. `git push`
+   2. `git fetch upstream`
+   3. `git checkout master`
+   4. `git rebase upstream/master`
+   5. `git push -f origin master`
 
 Using GitHub Desktop:
    1. Ensure you are in the master branch of your local copy of medieval-mss
