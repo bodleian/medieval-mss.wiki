@@ -44,6 +44,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Kaeppeli | | T. Kaeppeli, _Scriptores Ordinis Praedicatorum Medii Aevi_, 4 vols. (Rome, 1970-1993) | 
 | Lambert | | B. Lambert, _Bibliotheca Hieronymiana manuscripta. La tradition manuscrite des œuvres de Saint Jérôme_ (1969-1972) |
 | Lapidge & Sharpe | | Michael Lapidge and Richard Sharpe, _A bibliography of Celtic-Latin literature 400-1200_ (Dublin, 1985) |
+| MGH | | Monumenta Germaniae Historica. For the abbreviations for individual series, and links to online volumes, see http://www.mgh.de/dmgh/linking/kuerzel/ |
 | P&A | | Otto Pächt and J. J. G. Alexander, <i>Illuminated Manuscripts in the Bodleian Library Oxford</i>, 3 vols. (1966-1973); concordance and supplement by B. Barker-Benfield, 1974 |
 | PG | | Patrologia Graeca | 
 | PL | | Patrologia Latina |
@@ -51,10 +52,11 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | SBO | | _Sancti Bernardi Opera_, ed. J. Leclerq, C. H. Talbot, H. M. Rochais, 8 vols. (1957-77) |
 | SChr | | Sources chrétiennes (Paris, 1941-) |
 | Sharpe | _Handlist_ | R. Sharpe, _A Handlist of the Latin Writers of Great Britain and Ireland before 1540_ (Turnhout, 1997); ‘Additions and Corrections (1997-2001)’, _Publications of the Journal of Medieval Latin_ 1 (2001), 913-44 |
+| Schulte | | J. F. Schulte, _Die geschichte der quellen und literatur de canonischen rechts von Gratian bis auf die Gegenwart_, 3 vols. in 4 (Stuttgart, 1875-1880) |
 | SK | |  D. Schaller and E. Könsgen, _Initia carminum Latinorum saeculo undecimo antiquiorum_  (1977) |
 | Stegmüller | _Sent._ | F. Stegmüller, _Repertorium commentariorum in Sententias Petri Lombardi_, 2 vols. (Würzburg, 1947); supplement by V. Doucet, Quaracchi, 1954 |
-| Stegmüller |  | F. Stegmüller, _Repertorium Biblicum Medii Aevi_, 11 vols. (Madrid, 1940 [recte 1950] - 1980) [vols. 8-11 by V. Reinhardt] [online: http://www.repbib.uni-trier.de/cgi-bin/rebihome.tcl] |
-| Thorndike/Kibre = TK = TKI | | L. Thorndike and P. Kibre, _A catalogue of incipits of mediaeval scientific writings in Latin_, 2nd ed (London, 1963) [online: http://hdl.handle.net/2027/heb.31355] |
+| Stegmüller |  | F. Stegmüller, _Repertorium Biblicum Medii Aevi_, 11 vols. (Madrid, 1940 [recte 1950] - 1980) [vols. 8-11 by V. Reinhardt] online: http://www.repbib.uni-trier.de/cgi-bin/rebihome.tcl |
+| Thorndike/Kibre = TK = TKI | | L. Thorndike and P. Kibre, _A catalogue of incipits of mediaeval scientific writings in Latin_, 2nd ed (London, 1963) online: http://hdl.handle.net/2027/heb.31355 |
 | VD16 | | Verzeichnis der im deutschen Sprachbereich erschienenen Drucke des 16. Jahrhunderts (https://www.bsb-muenchen.de/sammlungen/historische-drucke/recherche/vd-16/) |
 | Walther = WIC| | H. Walther, _Initia carminum ac versuum Medii Aevi posterioris Latinorum_ (Göttingen, 1959; suppl. 1969) |
 | Zumkeller | | A. Zumkeller, _Manuskripte von Werken der Autoren des Augustiner-Eremitenordens in mitteleuropäischen Bibliotheken_ (1966) |
