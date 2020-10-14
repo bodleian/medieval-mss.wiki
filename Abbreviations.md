@@ -57,7 +57,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | SK | |  D. Schaller and E. Könsgen, _Initia carminum Latinorum saeculo undecimo antiquiorum_  (1977) |
 | Stegmüller | _Sent._ | F. Stegmüller, _Repertorium commentariorum in Sententias Petri Lombardi_, 2 vols. (Würzburg, 1947); supplement by V. Doucet, Quaracchi, 1954 |
 | Stegmüller |  | F. Stegmüller, _Repertorium Biblicum Medii Aevi_, 11 vols. (Madrid, 1940 [recte 1950] - 1980) [vols. 8-11 by V. Reinhardt] online: http://www.repbib.uni-trier.de/cgi-bin/rebihome.tcl |
-| Thorndike/Kibre = TK = TKI | | L. Thorndike and P. Kibre, _A catalogue of incipits of mediaeval scientific writings in Latin_, 2nd ed (London, 1963) online: http://hdl.handle.net/2027/heb.31355 |
+| Thorndike/Kibre = TK = TKI | | L. Thorndike and P. Kibre, _A catalogue of incipits of mediaeval scientific writings in Latin_, 2nd ed (London, 1963) online: http://hdl.handle.net/2027/heb.31355 electronic edition: http://cctr1.umkc.edu/cgi-bin/medievalacademy  |
 | USTC | | Universal Short Title Catalogue (https://www.ustc.ac.uk/) |
 | VD16 | | Verzeichnis der im deutschen Sprachbereich erschienenen Drucke des 16. Jahrhunderts (https://www.bsb-muenchen.de/sammlungen/historische-drucke/recherche/vd-16/) |
 | Verfasserlexikon | | _Die deutsche Literatur des Mittelalters: Verfasserlexikon_, ed. Kurt Ruh et al. (Berlin, 1978-)  |
