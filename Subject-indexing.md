@@ -3,14 +3,14 @@ When the catalogue was launched, subject indexing was provided for anonymous wor
 The new subject headings are outlined below. They represent only the first stage in an iterative process that will be refined as time goes on, and we welcome feedback on the categories, which can be raised as an issue on GitHUb. 
 
 ### Bible
-Books of the Bible, with or without gloss; Commentaries on the Bible or parts of it; tools for the study of the Bible (indexes, concordances, texts on Biblical names and places); so-called Biblical ‘apocrypha’
+Books of the Bible, with or without gloss; commentaries on the Bible or parts of it; tools for the study of the Bible (indexes, concordances, texts on Biblical names and places); so-called Biblical ‘apocrypha’.
 
 
 ### Bibliography
-Booklists, library catalogues
+Booklists, library catalogues.
 
 ### Christian literature
-Texts of religious devotion, meditation, mysticism and contemplation; prayers and hymns (if not liturgical); revelations and visions; religious lyric and narrative poetry
+Texts of religious devotion, meditation, mysticism and contemplation; prayers and hymns (if not liturgical); revelations and visions; religious lyric and narrative poetry.
 
 
 ### Classical literature
@@ -18,22 +18,22 @@ Texts by all writers of classical antiquity and pagan writers of late antiquity 
 
 
 ### Clergy
-Texts and documents relating to the papacy or secular clergy
+Texts and documents relating to the papacy or secular clergy.
 
 ### Conduct
-Texts on courtesy and upbringing; manners and etiquette
+Texts on courtesy and upbringing; manners and etiquette.
 
 ### Documents
-Single-sheet documents independent or bound into codexes; documentary materials written in (or added to) codexes; collections of documents, e.g. cartularies, registers
+Single-sheet documents independent or bound into codexes; documentary materials written in (or added to) codexes; collections of documents, e.g. cartularies, registers.
 
 ### Geography
-Texts on the history of particular places; descriptions of places; travel and pilgrimage guides; ‘de mirabilibus mundi’
+Texts on the history of particular places; descriptions of places; travel and pilgrimage guides; ‘de mirabilibus mundi’.
 
 ### Grammar
-Texts on grammar, etymology, spelling; dictionaries and lexica; texts on metre
+Texts on grammar, etymology, spelling; dictionaries and lexica; texts on metre.
 
 ### Hagiography
-Narratives relating to the lives and miracles of particular saints; collections of such narratives; material relating to the life of the Virgin Mary and Christ
+Narratives relating to the lives and miracles of particular saints; collections of such narratives; material relating to the life of the Virgin Mary and Christ.
 
 
 ### Heraldry
@@ -41,36 +41,26 @@ Texts on the art of heraldry and the origins of heraldry; collections of heraldr
 
 
 ### History
-Texts relating to the recent or distant past except for texts relating to Biblical history; biographies and lives of secular individuals as opposed to saints
+Texts relating to the recent or distant past except for texts relating to Biblical history; biographies and lives of secular individuals as opposed to saints.
 
 
 
 ### Indexes
-Indexes or tabulae to other works, formal and informal
+Indexes or tabulae to other works, formal and informal.
 
 ### Law
-Texts of civil law, commentaries thereon; texts of canon law, and commentaries theron; texts of feudal, urban or other customary law, and commentaries thereon; church councils and synods, papal decretals and bulls; statutes of institutions and organizations 
+Texts of civil law, commentaries thereon; texts of canon law, and commentaries theron; texts of feudal, urban or other customary law, and commentaries thereon; church councils and synods, papal decretals and bulls; statutes of institutions and organizations.
 
 
 ### Literature
-Non-religious writings; commentaries on such writings; fables and didactic literature
-Satire. Drama. Letters, letter collections; speeches and orations.
-‘Humanistic’ writings of the renaissance
-Popular and folk literature including proverbs.
+Non-religious writings; commentaries on such writings; fables and didactic literature; satire; drama; letters, letter collections; speeches and orations; ‘humanistic’ writings of the renaissance; popular and folk literature including proverbs.
 
 
 ### Liturgy
-Books used for mass or office; books of devotion deriving from or closely related to the liturgy (esp. Books of Hours); works relating to the theology, interpretation or performance of liturgy
-
-
-
-
-
-
-
+Books used for mass or office; books of devotion deriving from or closely related to the liturgy (esp. Books of Hours); works relating to the theology, interpretation or performance of liturgy.
 
 ### Medicine
-Theoretical and practical texts on human and veterinary medicine; medical recipes; herbals; popular medicine including charms and prognostications, chiromancy
+Theoretical and practical texts on human and veterinary medicine; medical recipes; herbals; popular medicine including charms and prognostications, chiromancy.
 
 
 ### Monasticism, and religious orders
@@ -78,41 +68,26 @@ Texts and documents relating to monks, nuns, friars, and other religious orders;
 
  
 ### Music
-Texts on the theory or study of music
-
-
-
-
-
-
-
-
-
+Texts on the theory or study of music.
 
 ### Natural history
 Works on the natural world; encyclopaedias; bestiaries; lapidaries
 
 ### Philosophy
-Logic; moral philosophy
-
-
-
+Logic; moral philosophy.
 
 ### Politics and government
 Works of political science and political philosophy, including texts in the ‘mirror of princes’ tradition and the Secreta secretorum; works on the orders of society collectively or individually, including texts on chivalry and knighthood; military manuals
 
 ### Rhetoric
-Instruction in the art of prose or poetic writing; speeches and orations considered as models of form; treatises on dictamen and letter-writing
-
-
-
+Instruction in the art of prose or poetic writing; speeches and orations considered as models of form; treatises on dictamen and letter-writing.
 
 ### Science
 Texts relating to the quadrivium (except music) including astronomy and astrology and mathematics; texts on compotus and calendar; 
-texts relating to ‘practical’ or ‘popular’ science (except medicine); including agriculture; optics and perspective; alchemy; recipes other than medical 
+texts relating to ‘practical’ or ‘popular’ science (except medicine); including agriculture; optics and perspective; alchemy; recipes other than medical. 
 
 ### Sermons
-Sermons; exempla; sermon notes and aids; artes praedicandi
+Sermons; exempla; sermon notes and aids; artes praedicandi.
 
 ### Theology
-Works of the Church Fathers and of later theologians; works of systematic, sacramental, pastoral, etc. theology; ascetic theology; texts on the sacraments including mass, confession and penance, excommunication
+Works of the Church Fathers and of later theologians; works of systematic, sacramental, pastoral, etc. theology; ascetic theology; texts on the sacraments including mass, confession and penance, excommunication.
