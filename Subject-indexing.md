@@ -1,6 +1,6 @@
 When the catalogue was launched, subject indexing was provided for anonymous works only, using Latin subject headings based on those used by the _Corpus of British Medieval Library Catalogues_. In 2020 we decided to replace those subject headings with English-language equivalents that were aligned with those used by the Library of Congress, to reduce their number slightly, and to extend them to authored works. These changes are currently (October 2020) in progress and should be complete by the end of the year. During the period October-December 2020 results from filtering by subject will be inconsistent.
 
-The new subject headings are outlined below. They represent only the first stage in an iterative process that will be refined as time goes on, and We welcome feedback on the categories, which can be raised as an issue on GitHUb. 
+The new subject headings are outlined below. They represent only the first stage in an iterative process that will be refined as time goes on, and we welcome feedback on the categories, which can be raised as an issue on GitHUb. 
 
 ### Bible
 Books of the Bible, with or without gloss; Commentaries on the Bible or parts of it; tools for the study of the Bible (indexes, concordances, texts on Biblical names and places); so-called Biblical ‘apocrypha’
