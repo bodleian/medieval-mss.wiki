@@ -48,6 +48,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | P&A | | Otto Pächt and J. J. G. Alexander, <i>Illuminated Manuscripts in the Bodleian Library Oxford</i>, 3 vols. (1966-1973); concordance and supplement by B. Barker-Benfield, 1974 |
 | PG | | Patrologia Graeca | 
 | PL | | Patrologia Latina |
+| PLS | |  _Patrologiae cursus completus a J.P. Migne editus et Parisiis anno Domini 1844 excusus. Series Latina : supplementum_, ed. A. Hamman, 5 vols. (1958-1974) |
 | SAO | | _Sancti Anselmi Opera_, ed. F. S. Schmitt, 6 vols in 2, 1968 |
 | SBO | | _Sancti Bernardi Opera_, ed. J. Leclerq, C. H. Talbot, H. M. Rochais, 8 vols. (1957-77) |
 | SChr | | Sources chrétiennes (Paris, 1941-) |
