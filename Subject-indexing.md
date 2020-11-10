@@ -90,4 +90,4 @@ texts relating to ‘practical’ or ‘popular’ science (except medicine); in
 Sermons; exempla; sermon notes and aids; artes praedicandi.
 
 ### Theology
-Works of the Church Fathers and of later theologians; works of systematic, sacramental, pastoral, etc. theology; ascetic theology; texts on the sacraments including mass, confession and penance, excommunication.
+Works of the Church Fathers and of later theologians; works of systematic, sacramental, pastoral, etc. theology; ascetic theology; texts on the theology of the sacraments including mass, confession and penance, excommunication; works relating to the performance of the liturgy should be indexed under Liturgy and works relating to the administration of penance and excommunication should be indexed under Law.
