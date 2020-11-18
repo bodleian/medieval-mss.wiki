@@ -15,9 +15,11 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | <i>BMC</i> | | British Museum, <i>Catalogue of Books Printed in the Fifteenth Century now in the British Museum,</i> 12 vols. (London, 1908–85) |
 | Boase<sup>1</sup> | | C. W. Boase, <i>Register of the Rectors and Fellows … of Exeter College Oxford with Illustrative Documents and a History of the College,</i> 2 vols. (Oxford, 1879, 1894) |
 | Boase<sup>2</sup> | | C. W. Boase, <i>Registrum collegii Exoniensis</i> …, new edn., OHS, 27 (Oxford, 1894) |
+| Brou | | D. L. Brou, _The psalter collects from V–VIth century sources (Three Series)_, Henry Bradshaw Society 83 (London: Henry Bradshaw Society, 1949) |
 | <i>BRUC</i> | | A. B. Emden, <i>A Biographical Register of the University of Cambridge to 1500</i> (Cambridge, 1963) |
 | <i>BRUO</i> | | A. B. Emden, <i>A Biographical Register of the University of Oxford to A. D. 1500</i> (Oxford, 1957–9) |
 |<i>BRUO 1501–1540</i> | | A. B. Emden, <i>A Biographical Register of the University of Oxford A.D. 1501 to 1540,</i> 3 vols. (Oxford, 1974) |
+| Bruyne | | D. de Bruyne, _Préfaces de la Bible latine_ (Namur: Auguste Godenne, 1920) |
 | Bursill-Hall, <i>Census</i> | | G. L. Bursill-Hall, <i>A Census of Medieval Latin Grammatical Manuscripts</i> (Stuttgart, 1981) |
 | CBMLC | | Corpus of British Medieval Library Catalogues |
 | CCCM | | Corpus Christianorum, Continuatio Medievalis |
@@ -49,6 +51,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | PG | | Patrologia Graeca | 
 | PL | | Patrologia Latina |
 | PLS | |  _Patrologiae cursus completus a J.P. Migne editus et Parisiis anno Domini 1844 excusus. Series Latina : supplementum_, ed. A. Hamman, 5 vols. (1958-1974) |
+| Salmon | | P. Salmon, _Les ‘Tituli psalmorum’ des manuscrits latins_ (Rome: Abbaye Saint-Jérôme; Vatican City: Libreria Vaticana, 1959) |
 | SAO | | _Sancti Anselmi Opera_, ed. F. S. Schmitt, 6 vols in 2, 1968 |
 | SBO | | _Sancti Bernardi Opera_, ed. J. Leclerq, C. H. Talbot, H. M. Rochais, 8 vols. (1957-77) |
 | SChr | | Sources chrétiennes (Paris, 1941-) |
