@@ -14,7 +14,7 @@ Texts of religious devotion, meditation, mysticism and contemplation; prayers an
 
 
 ### Classical literature
-Texts by all writers of classical antiquity and pagan writers of late antiquity (but not late antique Christian writers); commentaries on those texts that do not fall into other subject areas (e.g. for commentaries on Aristotle see philosophy, for commentaries on Horace see classical literature). 
+Texts by all writers of classical antiquity and pagan writers of late antiquity (but not late antique Christian writers); commentaries on those texts that do not fall into other subject areas (e.g. for commentaries on Aristotle see philosophy, for commentaries on Horace see classical literature); texts on mythography. 
 
 
 ### Clergy
@@ -27,7 +27,7 @@ Texts on courtesy and upbringing; manners and etiquette.
 Single-sheet documents independent or bound into codexes; documentary materials written in (or added to) codexes; collections of documents, e.g. cartularies, registers.
 
 ### Geography
-Texts on the history of particular places; descriptions of places; travel and pilgrimage guides; ‘de mirabilibus mundi’.
+Texts on the history of particular places; descriptions of places; travel and pilgrimage guides; ‘de mirabilibus mundi’; for Biblical geography see Bible.
 
 ### Grammar
 Texts on grammar, etymology, spelling; dictionaries and lexica; texts on metre.
@@ -42,8 +42,6 @@ Texts on the art of heraldry and the origins of heraldry; collections of heraldr
 
 ### History
 Texts relating to the recent or distant past except for texts relating to Biblical history; biographies and lives of secular individuals as opposed to saints.
-
-
 
 ### Indexes
 Indexes or tabulae to other works, formal and informal.
@@ -64,20 +62,20 @@ Theoretical and practical texts on human and veterinary medicine; medical recipe
 
 
 ### Monasticism, and religious orders
-Texts and documents relating to monks, nuns, friars, and other religious orders; monastic rules; texts for novices; commentaries on monastic rules; writings in the Vitas Patrum tradition
+Texts and documents relating to monks, nuns, friars, and other religious orders; monastic rules; texts for novices; commentaries on monastic rules; writings in the Vitas Patrum tradition.
 
  
 ### Music
 Texts on the theory or study of music.
 
 ### Natural history
-Works on the natural world; encyclopaedias; bestiaries; lapidaries
+Works on the natural world; encyclopaedias; bestiaries; lapidaries.
 
 ### Philosophy
 Logic; moral philosophy.
 
 ### Politics and government
-Works of political science and political philosophy, including texts in the ‘mirror of princes’ tradition and the Secreta secretorum; works on the orders of society collectively or individually, including texts on chivalry and knighthood; military manuals
+Works of political science and political philosophy, including texts in the ‘mirror of princes’ tradition and the Secreta secretorum; works on the orders of society collectively or individually, including texts on chivalry and knighthood; military manuals.
 
 ### Rhetoric
 Instruction in the art of prose or poetic writing; speeches and orations considered as models of form; treatises on dictamen and letter-writing.
@@ -90,4 +88,4 @@ texts relating to ‘practical’ or ‘popular’ science (except medicine); in
 Sermons; exempla; sermon notes and aids; artes praedicandi.
 
 ### Theology
-Works of the Church Fathers and of later theologians; works of systematic, sacramental, pastoral, etc. theology; ascetic theology; texts on the theology of the sacraments including mass, confession and penance, excommunication; works relating to the performance of the liturgy should be indexed under Liturgy and works relating to the administration of penance and excommunication should be indexed under Law.
+Works of the Church Fathers and of later theologians; works of systematic, sacramental, pastoral, etc. theology; ascetic theology; texts on the theology of the sacraments including mass, confession and penance, excommunication. Works relating to the performance of the liturgy should be indexed under Liturgy and works relating to the administration of penance and excommunication should be indexed under Law.
