@@ -29,10 +29,11 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | <i>CMA</i> | | (E. Bernard), <i>Catalogi scriptorum Angliae et Hiberniae</i> (Oxford, 1697) |
 | CPG | | M. Geerard [et al.], _Clavis patrum Graecorum_, 2nd ed., 6 vols. (Turnhout, 1974-1987) |
 | CPL | | E. Dekkers and E. Gaar, _Clavis patrum Latinorum_, 3rd ed. (Turnhout, 1995) |
+| CPPM | | _Clavis patristica pseudepigraphorum medii aevi_ (1990-) |
 | Dean & Boulton | | Ruth J. Dean and Maureen B.M. Boulton, _Anglo-Norman literature : a guide to texts and manuscripts_ (London, 1999) | 
 | DIMEV  | | The Digital Index of Middle English Verse [http://www.dimev.net/] |
-| Emden | BRUC | A. B. Emden, _A Biographical Register of the University of Cambridge to A.D. 1500, 3 vols. (1963) |
-| Emden | BRUO | A. B. Emden, _A Biographical Register of the University of Oxford to A.D. 1500, 3 vols. (1957-9) |
+| Emden | BRUC | A. B. Emden, _A Biographical Register of the University of Cambridge to A.D. 1500_, 3 vols. (1963) |
+| Emden | BRUO | A. B. Emden, _A Biographical Register of the University of Oxford to A.D. 1500_, 3 vols. (1957-9) |
 | Glorieux | Arts. | P. Glorieux, _La Faculté des arts et ses maîtres au XIIIe siècle_ (Paris, 1971) |
 | Glorieux | Théol. | P. Glorieux, _Répertoire des maîtres en théologie de Paris au XIIIe siècle_, 2 vols. (Paris, 1933-4) |
 | GW | | Gesamtkatalog der Wiegendrucke (https://www.gesamtkatalogderwiegendrucke.de/) |
