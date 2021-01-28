@@ -26,7 +26,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | CCSL | | Corpus Christianorum, Series Latina |
 | Chevalier | RH, Rep. Hymn. | U. Chevalier, _Repertorium hymnologicum_, 6 vols (Louvain, 1892-1921) |
 | <i>CIC</i> | | <i>Corpus iuris civilis, i: Institutiones, Digesta,</i> ed. P. Krueger and Th. Mommsen (Berlin, 1870, repr. 1954); <i>ii: Codex Justinianus,</i> ed. P. Krueger (Berlin, 1892) |
-| <i>CMA</i> | | (E. Bernard), <i>Catalogi scriptorum Angliae et Hiberniae</i> (Oxford, 1697) |
+| <i>CMA</i> | | (E. Bernard), <i>Catalogi manuscriptorum Angliae et Hiberniae</i> (Oxford, 1697) |
 | CPG | | M. Geerard [et al.], _Clavis patrum Graecorum_, 2nd ed., 6 vols. (Turnhout, 1974-1987) |
 | CPL | | E. Dekkers and E. Gaar, _Clavis patrum Latinorum_, 3rd ed. (Turnhout, 1995) |
 | CPPM | | _Clavis patristica pseudepigraphorum medii aevi_ (1990-) |
