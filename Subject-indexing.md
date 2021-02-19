@@ -1,4 +1,4 @@
-When the catalogue was launched, subject indexing was provided for anonymous works only, using Latin subject headings based on those used by the _Corpus of British Medieval Library Catalogues_. In 2020 we decided to replace those subject headings with English-language equivalents that were aligned with those used by the Library of Congress, to reduce their number slightly, and to extend them to authored works. These changes are currently (October 2020) in progress and should be complete by the end of the year. During the period October-December 2020 results from filtering by subject will be inconsistent.
+When the catalogue was launched, subject indexing was provided for anonymous works only, using Latin subject headings based on those used by the _Corpus of British Medieval Library Catalogues_. In 2020 we decided to replace those subject headings with English-language equivalents that were aligned with those used by the Library of Congress, to reduce their number slightly, and to extend them to authored works. These changes are currently (October 2020) in progress and should be complete by spring 2021. During the period October-spring 2021 results from filtering by subject will be inconsistent.
 
 The new subject headings are outlined below. They represent only the first stage in an iterative process that will be refined as time goes on, and we welcome feedback on the categories, which can be raised as an issue on GitHUb. 
 
@@ -76,6 +76,9 @@ Logic; moral philosophy.
 
 ### Politics and government
 Works of political science and political philosophy, including texts in the ‘mirror of princes’ tradition and the Secreta secretorum; works on the orders of society collectively or individually, including texts on chivalry and knighthood; military manuals.
+
+### Recreation
+Works relating to games and pasttimes, including hunting.
 
 ### Rhetoric
 Instruction in the art of prose or poetic writing; speeches and orations considered as models of form; treatises on dictamen and letter-writing.
