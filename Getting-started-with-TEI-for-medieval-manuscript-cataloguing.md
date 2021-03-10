@@ -75,7 +75,7 @@ Here is an example of a more complex item with nested content:
 
 ```xml
 <msItem xml:id="MS_Laud_Misc_246-item4" n="4">
-    <locus>(fols. 59v-107v)</locus>
+    <locus>(fols. 59v–107v)</locus>
     <author key="person_59875293">Bernard of Clairvaux</author>
     <title key="work_1054">Sermones per annum siue de tempore et de sanctis</title>
     <note>(selection)</note>
@@ -131,8 +131,8 @@ The `<physDesc>` element contains the physical description of the manuscript. It
     <layoutDesc>
         <layout columns="2" ruledLines="26">Ruled in ink. 2 columns of 
                 26 lines, ruled space <dimensions unit="mm" type="ruled">
-             <height max="341" min="337">c. 337-41</height>
-             <width min="233" max="236">233-6</width>
+             <height max="341" min="337">c. 337–41</height>
+             <width min="233" max="236">233–6</width>
            </dimensions>
         </layout>
     </layoutDesc>
@@ -210,7 +210,7 @@ The `<history>` element describes the manuscripts origin, provenance, and acquis
         Kilian in the Laud collection (<bibl type="MS" subtype="internal">MS. Laud Misc. 153</bibl>, <bibl 
         type="MS" subtype="internal">MS. Laud Misc. 155b</bibl>, <bibl type="MS" subtype="internal">MS. 
         Laud Misc. 157</bibl>).</provenance>
-    <provenance when="1636"><persName role="fmo" key="person_54940373">William Laud, 1573-1645</persName>: 
+    <provenance when="1636"><persName role="fmo" key="person_54940373">William Laud, 1573–1645</persName>: 
         his ex libris, 1636, fol. 1r.</provenance>
     <acquisition when="1639">Given to the Bodleian as part of his third donation, dispatched on 28 June 
         1639.</acquisition>
