@@ -173,7 +173,7 @@ This is presented in a series of `<handNote>` elements. The `@script` attribute 
 
     ```xml
     <bindingDesc>
-        <binding notAfter="1639" notBefore="1637">
+        <binding notBefore="1637" notAfter="1639">
             <p>Brown tanned calf over laminated pulpboard for Abp. Laud, 1637–1639.</p>
         </binding>
     </bindingDesc>
@@ -196,7 +196,7 @@ The `<history>` element describes the manuscripts origin, provenance, and acquis
             <country key="place_7000084">German</country>, <settlement 
             key="place_7004335">Würzburg</settlement> (<orgName key="org_148998848">St. Kylian</orgName> (?))
         </origPlace>
-        <origDate calendar="Gregorian" notAfter="1410" notBefore="1400">15th century, beginning</origDate>
+        <origDate calendar="Gregorian" notBefore="1400" notAfter="1410">15th century, beginning</origDate>
     </origin>
     ```
 
@@ -205,7 +205,7 @@ The `<history>` element describes the manuscripts origin, provenance, and acquis
     These elements describe the provenance and acquisition of the manuscript. Dating attributes can be used to provide a machine readable date. The names of persons are marked up using the `<persName>` element with `@role` and `@key` attributes.
 
     ```xml
-    <provenance notAfter="1500" notBefore="1400"><orgName role="fmo" key="org_148998848">Würzburg, Domstift 
+    <provenance notBefore="1400" notAfter="1500"><orgName role="fmo" key="org_148998848">Würzburg, Domstift 
         St Kilian</orgName> (?): fifteenth-century foliation resembles that  of other manuscripts from St 
         Kilian in the Laud collection (<bibl type="MS" subtype="internal">MS. Laud Misc. 153</bibl>, <bibl 
         type="MS" subtype="internal">MS. Laud Misc. 155b</bibl>, <bibl type="MS" subtype="internal">MS. 
