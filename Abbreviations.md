@@ -45,6 +45,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | ISTC | |  Incunabula Short Title Catalogue (https://data.cerl.org/istc/_search) |
 | Jaffé | | P. Jaffé, _Regesta pontificum Romanorum : ab condita ecclesia ad annum post Christum natum MCXCVIII_, 3rd ed., 3 vols (2016-) | 
 | Kaeppeli | | T. Kaeppeli, _Scriptores Ordinis Praedicatorum Medii Aevi_, 4 vols. (Rome, 1970-1993) | 
+| LALME | |  Angus McIntosh, M. L. Samuels, et al., _A Linguistic Atlas of Later Mediaeval English_, 4 vols. (Aberdeen, 1988) |
 | Lambert | | B. Lambert, _Bibliotheca Hieronymiana manuscripta. La tradition manuscrite des œuvres de Saint Jérôme_ (1969-1972) |
 | Lapidge & Sharpe | | Michael Lapidge and Richard Sharpe, _A bibliography of Celtic-Latin literature 400-1200_ (Dublin, 1985) |
 | MGH | | Monumenta Germaniae Historica. For the abbreviations for individual series, and links to online volumes, see http://www.mgh.de/dmgh/linking/kuerzel/ |
