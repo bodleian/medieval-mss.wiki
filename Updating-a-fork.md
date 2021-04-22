@@ -1,3 +1,5 @@
+<!-- NOTE: This has been copied to https://github.com/fihristorg/fihrist-mss/wiki/Updating-a-fork so if you edit this then also edit that (remembering to change the URLs). -->
+
 If you have via a fork of this repository, and need to update it, you can use **one** of the following methods. Whichever you choose, to avoid conflicts it is best to do so after you have committed, pushed, submitted your changes as a pull request, and had that approved and merged by the Bodleian.
 
 Using the command line:
