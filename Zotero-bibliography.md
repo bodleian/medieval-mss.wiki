@@ -1,7 +1,7 @@
 A bibliography of published references to manuscripts in the Bodleian Library and other Oxford collections is published on [Zotero](https://www.zotero.org/bodleianwmss/items). 
 
 ## Scope, nature, and coverage
-The bibliography began as a card index in the 1890s which was continued until 2018 but is no longer maintained. The index cards are in the process of being converted to electronic form. The Zotero bibliography currently includes (1) all references to all manuscripts after _c_. 1992; (2) complete references for all manuscripts with shelfmarks Add. - Douce 399 and Lat. bib. to Wood.   
+The bibliography began as a card index in the 1890s which was continued until 2018 but is no longer maintained in physical form. The index cards are in the process of being converted to electronic form. The Zotero bibliography currently includes (1) all references to all manuscripts after _c_. 1992; (2) complete references for all manuscripts with shelfmarks Add. - Douce 399 and Lat. bib. to Wood.   
 
 Bibliographical information on the cards is often incomplete. For example, a card might cite a journal article only by journal title, volume, and page, without supplying the author or article title. As a result several records in Zotero are also incomplete, although there should always be sufficient information to locate a reference. For similar reasons there are a number of duplicate records in the bibliography, although we are working hard to reduce these.
 
