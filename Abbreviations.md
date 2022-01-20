@@ -10,15 +10,17 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Bale, <i>Index</i> | | John Bale, <i>Index Britanniae scriptorum: John Bale’s Index of British and Other Writers,</i> ed. R. L. Poole and M. Bateson (Oxford, 1902), repr. with an introduction by C. Brett and J. P. Carley (Cambridge, 1990) |
 | BHG | | _Bibliotheca hagiographica Graeca_, 3rd ed., 3 vols. (Brussels, 1957) |
 | BHL | | _Bibliotheca hagiographica latina_, 2 vols. (Brussels, 1898-1901); suppl. Brussels, 1986 |
+| BL | | British Library, London |
 | Bloomfield | | M. W. Bloomfield <i>et al., Incipits of Latin Works on the Vices and Virtues, 1100–1500 A. D.</i> (Cambridge, Mass., 1979) |
 | <i>BLR</i> | | <i>Bodleian Library Record,</i> 1– (Oxford, 1939– ) |
 | <i>BMC</i> | | British Museum, <i>Catalogue of Books Printed in the Fifteenth Century now in the British Museum,</i> 12 vols. (London, 1908–85) |
 | Boase<sup>1</sup> | | C. W. Boase, <i>Register of the Rectors and Fellows … of Exeter College Oxford with Illustrative Documents and a History of the College,</i> 2 vols. (Oxford, 1879, 1894) |
 | Boase<sup>2</sup> | | C. W. Boase, <i>Registrum collegii Exoniensis</i> …, new edn., OHS, 27 (Oxford, 1894) |
-| Brou | | D. L. Brou, _The psalter collects from V–VIth century sources (Three Series)_, Henry Bradshaw Society 83 (London: Henry Bradshaw Society, 1949) |
+| Briquet | |  C-M Briquet, ed. Allan Stevenson, _Les filigranes: Dictionnaire historique des marques du papier des leur apparition vers 1292 jusqu'en 1600: A Facsimile of the 1907 edition with supplementary material contributed by a number of scholars_, 4 vols. (Amsterdam, 1968)  |
 | <i>BRUC</i> | | A. B. Emden, <i>A Biographical Register of the University of Cambridge to 1500</i> (Cambridge, 1963) |
 | <i>BRUO</i> | | A. B. Emden, <i>A Biographical Register of the University of Oxford to A. D. 1500</i> (Oxford, 1957–9) |
 |<i>BRUO 1501–1540</i> | | A. B. Emden, <i>A Biographical Register of the University of Oxford A.D. 1501 to 1540,</i> 3 vols. (Oxford, 1974) |
+| Brou | | D. L. Brou, _The psalter collects from V–VIth century sources (Three Series)_, Henry Bradshaw Society 83 (London: Henry Bradshaw Society, 1949) |
 | Bruyne | | D. de Bruyne, _Préfaces de la Bible latine_ (Namur: Auguste Godenne, 1920) |
 | Bursill-Hall, <i>Census</i> | | G. L. Bursill-Hall, <i>A Census of Medieval Latin Grammatical Manuscripts</i> (Stuttgart, 1981) |
 | CBMLC | | Corpus of British Medieval Library Catalogues |
@@ -31,14 +33,16 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | CPL | | E. Dekkers and E. Gaar, _Clavis patrum Latinorum_, 3rd ed. (Turnhout, 1995) |
 | CPPM | | _Clavis patristica pseudepigraphorum medii aevi_ (1990-) |
 | Dean & Boulton | | Ruth J. Dean and Maureen B.M. Boulton, _Anglo-Norman literature : a guide to texts and manuscripts_ (London, 1999) | 
+| DNB | | Dictionary of National Biography | 
 | DIMEV  | | The Digital Index of Middle English Verse [http://www.dimev.net/] |
 | Emden | BRUC | A. B. Emden, _A Biographical Register of the University of Cambridge to A.D. 1500_, 3 vols. (1963) |
 | Emden | BRUO | A. B. Emden, _A Biographical Register of the University of Oxford to A.D. 1500_, 3 vols. (1957-9) |
 | GCS || Die Griechischen Christlichen Schriftsteller |
 | Glorieux | Arts. | P. Glorieux, _La Faculté des arts et ses maîtres au XIIIe siècle_ (Paris, 1971) |
 | Glorieux | Théol. | P. Glorieux, _Répertoire des maîtres en théologie de Paris au XIIIe siècle_, 2 vols. (Paris, 1933-4) |
-| GW | | Gesamtkatalog der Wiegendrucke (https://www.gesamtkatalogderwiegendrucke.de/) |
+| Goy | | Rudolf Goy, _Die Überlieferung der Werke Hugos von St Viktor_ (Stuttgart, 1976) |
 | Grégoire | | R. Grégoire, _Homéliaires liturgiques médiévaux : analyse de manuscrits_ (Spoleto, 1980) |
+| GW | | Gesamtkatalog der Wiegendrucke (https://www.gesamtkatalogderwiegendrucke.de/) |
 | Hain | | L. Hain, _Repertorium bibliographicum_, 8 vols. (Stuttgart, 1826-38, repr. Milan, 1948), with Supplement by W. A. Copinger (London, 1895-1902; repr. Milan, 1950) |
 | Hutter | | I. Hutter, _Corpus der byzantinischen Miniaturenhandschriften_ (1977-1997) |
 | ICO | | _Ioannis Chrysostomi Opera Omnia_, ed. S. Gelenius (Basel, 1547) |
@@ -50,6 +54,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | LALME | |  Angus McIntosh, M. L. Samuels, et al., _A Linguistic Atlas of Later Mediaeval English_, 4 vols. (Aberdeen, 1988) |
 | Lambert | | B. Lambert, _Bibliotheca Hieronymiana manuscripta. La tradition manuscrite des œuvres de Saint Jérôme_ (1969-1972) |
 | Lapidge & Sharpe | | Michael Lapidge and Richard Sharpe, _A bibliography of Celtic-Latin literature 400-1200_ (Dublin, 1985) |
+| Laud Exhib | | _An Exhibition of Manuscripts to Commemorate the 400th Anniversary of the Birth of Archbishop Laud 7 October 1573-10 January 1634_ (Oxford, 1973) | 
 | MGH | | Monumenta Germaniae Historica. For the abbreviations for individual series, and links to online volumes, see http://www.mgh.de/dmgh/linking/kuerzel/ |
 | OT | | S. J. Ogilvie-Thomson (ed.), The Index of Middle English Prose VIII: Manuscripts Containing Middle English Prose in Oxford College Libraries (Cambridge, 1991) |
 | P&A | | Otto Pächt and J. J. G. Alexander, <i>Illuminated Manuscripts in the Bodleian Library Oxford</i>, 3 vols. (1966-1973); concordance and supplement by B. Barker-Benfield, 1974 |
@@ -71,5 +76,6 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | VD16 | | Verzeichnis der im deutschen Sprachbereich erschienenen Drucke des 16. Jahrhunderts (https://www.bsb-muenchen.de/sammlungen/historische-drucke/recherche/vd-16/) |
 | Verfasserlexikon | | _Die deutsche Literatur des Mittelalters: Verfasserlexikon_, ed. Kurt Ruh et al. (Berlin, 1978-)  |
 | Walther = WIC| | H. Walther, _Initia carminum ac versuum Medii Aevi posterioris Latinorum_ (Göttingen, 1959; suppl. 1969) |
+| Watson | _Savile_ | Andrew G. Watson, _The Manuscripts of Henry Savile of Banke_ (London, 1969) |
 | WZIS | | Wasserzeichen-Informationssystem (https://www.wasserzeichen-online.de) |
 | Zumkeller | | A. Zumkeller, _Manuskripte von Werken der Autoren des Augustiner-Eremitenordens in mitteleuropäischen Bibliotheken_ (1966) |
