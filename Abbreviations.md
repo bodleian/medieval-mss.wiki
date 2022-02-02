@@ -8,6 +8,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Alexander and Temple | | J.J.G. Alexander and E. Temple, <i>Illuminated Manuscripts in Oxford College Libraries, the University Archives and the Taylor Institution</i> (Oxford, 1985) |
 | <i>AO</i> | | J. Foster, <i>Alumni Oxonienses, early series,</i> 4 vols. (Oxford, 1891–2) |
 | Bale, <i>Index</i> | | John Bale, <i>Index Britanniae scriptorum: John Bale’s Index of British and Other Writers,</i> ed. R. L. Poole and M. Bateson (Oxford, 1902), repr. with an introduction by C. Brett and J. P. Carley (Cambridge, 1990) |
+| BAV | | Biblioteca Apostolica Vaticana |
 | BHG | | _Bibliotheca hagiographica Graeca_, 3rd ed., 3 vols. (Brussels, 1957) |
 | BHL | | _Bibliotheca hagiographica latina_, 2 vols. (Brussels, 1898-1901); suppl. Brussels, 1986 |
 | BL | | British Library, London |
