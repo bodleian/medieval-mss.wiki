@@ -35,6 +35,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Dean & Boulton | | Ruth J. Dean and Maureen B.M. Boulton, _Anglo-Norman literature : a guide to texts and manuscripts_ (London, 1999) | 
 | DNB | | Dictionary of National Biography | 
 | DIMEV  | | The Digital Index of Middle English Verse [http://www.dimev.net/] |
+| DSO  | | _Joannis Duns Scoti doctoris subtilis, ordinis minorum opera omnia. Editio nova juxta editionem Waddingi XII tomos continentem a patribus franciscanis de observantia accurate recognita_, 26 vols. (1891, repr. 1969) | 
 | Emden | BRUC | A. B. Emden, _A Biographical Register of the University of Cambridge to A.D. 1500_, 3 vols. (1963) |
 | Emden | BRUO | A. B. Emden, _A Biographical Register of the University of Oxford to A.D. 1500_, 3 vols. (1957-9) |
 | GCS || Die Griechischen Christlichen Schriftsteller |
