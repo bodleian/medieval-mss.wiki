@@ -24,6 +24,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Brou | | D. L. Brou, _The psalter collects from V–VIth century sources (Three Series)_, Henry Bradshaw Society 83 (London: Henry Bradshaw Society, 1949) |
 | Bruyne | | D. de Bruyne, _Préfaces de la Bible latine_ (Namur: Auguste Godenne, 1920) |
 | Bursill-Hall, <i>Census</i> | | G. L. Bursill-Hall, <i>A Census of Medieval Latin Grammatical Manuscripts</i> (Stuttgart, 1981) |
+| Cameron | | Angus Cameron, `A List of Old English Texts' in _A Plan for the Dictionary of Old English_, ed. R. Frank and A. Cameron (Toronto: University of Toronto Press, 1973), pp. 25-306; online: https://tapor.library.utoronto.ca/doe/#listoftext | 
 | CBMLC | | Corpus of British Medieval Library Catalogues |
 | CCCM | | Corpus Christianorum, Continuatio Medievalis |
 | CCSL | | Corpus Christianorum, Series Latina |
