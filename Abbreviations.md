@@ -46,6 +46,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Goy | | Rudolf Goy, _Die Überlieferung der Werke Hugos von St Viktor_ (Stuttgart, 1976) |
 | Grégoire | | R. Grégoire, _Homéliaires liturgiques médiévaux : analyse de manuscrits_ (Spoleto, 1980) |
 | GW | | Gesamtkatalog der Wiegendrucke (https://www.gesamtkatalogderwiegendrucke.de/) |
+| Heawood | | Edward Heawood, _Watermarks mainly of the 17th and 18th centuries_. Hilversum (The Paper Publications Society) 1950 (Monumenta Chartae Papyraceae, vol. I). |
 | Hain | | L. Hain, _Repertorium bibliographicum_, 8 vols. (Stuttgart, 1826-38, repr. Milan, 1948), with Supplement by W. A. Copinger (London, 1895-1902; repr. Milan, 1950) |
 | Hutter | | I. Hutter, _Corpus der byzantinischen Miniaturenhandschriften_ (1977-1997) |
 | ICO | | _Ioannis Chrysostomi Opera Omnia_, ed. S. Gelenius (Basel, 1547) |
