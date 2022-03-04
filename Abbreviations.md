@@ -15,6 +15,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Bloomfield | | M. W. Bloomfield <i>et al., Incipits of Latin Works on the Vices and Virtues, 1100–1500 A. D.</i> (Cambridge, Mass., 1979) |
 | <i>BLR</i> | | <i>Bodleian Library Record,</i> 1– (Oxford, 1939– ) |
 | <i>BMC</i> | | British Museum, <i>Catalogue of Books Printed in the Fifteenth Century now in the British Museum,</i> 12 vols. (London, 1908–85) |
+| BnF | | Bibliothèque nationale de France, Paris |
 | Boase<sup>1</sup> | | C. W. Boase, <i>Register of the Rectors and Fellows … of Exeter College Oxford with Illustrative Documents and a History of the College,</i> 2 vols. (Oxford, 1879, 1894) |
 | Boase<sup>2</sup> | | C. W. Boase, <i>Registrum collegii Exoniensis</i> …, new edn., OHS, 27 (Oxford, 1894) |
 | Briquet | |  C-M Briquet, ed. Allan Stevenson, _Les filigranes: Dictionnaire historique des marques du papier des leur apparition vers 1292 jusqu'en 1600: A Facsimile of the 1907 edition with supplementary material contributed by a number of scholars_, 4 vols. (Amsterdam, 1968)  |
@@ -23,6 +24,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 |<i>BRUO 1501–1540</i> | | A. B. Emden, <i>A Biographical Register of the University of Oxford A.D. 1501 to 1540,</i> 3 vols. (Oxford, 1974) |
 | Brou | | D. L. Brou, _The psalter collects from V–VIth century sources (Three Series)_, Henry Bradshaw Society 83 (London: Henry Bradshaw Society, 1949) |
 | Bruyne | | D. de Bruyne, _Préfaces de la Bible latine_ (Namur: Auguste Godenne, 1920) |
+| BSB | | Bayerische Staatsbibliothek, Munich |
 | Bursill-Hall, <i>Census</i> | | G. L. Bursill-Hall, <i>A Census of Medieval Latin Grammatical Manuscripts</i> (Stuttgart, 1981) |
 | Cameron | | Angus Cameron, `A List of Old English Texts' in _A Plan for the Dictionary of Old English_, ed. R. Frank and A. Cameron (Toronto: University of Toronto Press, 1973), pp. 25-306; online: https://tapor.library.utoronto.ca/doe/#listoftext | 
 | CBMLC | | Corpus of British Medieval Library Catalogues |
@@ -34,6 +36,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | CPG | | M. Geerard [et al.], _Clavis patrum Graecorum_, 2nd ed., 6 vols. (Turnhout, 1974-1987) |
 | CPL | | E. Dekkers and E. Gaar, _Clavis patrum Latinorum_, 3rd ed. (Turnhout, 1995) |
 | CPPM | | _Clavis patristica pseudepigraphorum medii aevi_ (1990-) |
+| CUL | | Cambridge University Library |
 | Dean & Boulton | | Ruth J. Dean and Maureen B.M. Boulton, _Anglo-Norman literature : a guide to texts and manuscripts_ (London, 1999) | 
 | DNB | | Dictionary of National Biography | 
 | DIMEV  | | The Digital Index of Middle English Verse [http://www.dimev.net/] |
