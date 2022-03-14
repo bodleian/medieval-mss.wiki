@@ -1,10 +1,10 @@
-## College catalogues
+# College catalogues
 
 The original editorial conventions of the college catalogues are reproduced below as they appeared in the print editions.
 
-### Christ Church
+## Christ Church
 
-The Format of the Descriptions
+### The Format of the Descriptions
 
 Each of the descriptions follows a set outline.  This consists of the following parts:
 
@@ -46,13 +46,13 @@ A second paragraph follows when information can be discerned about any previous 
 
 8.  A paragraph (or series of them) indicating the evidence for PROVENANCE. In this section internal and external evidence of use and ownership is gathered in chronological order, ending with any signs of its place in the ChCh collection.
 
-Abbreviations commonly used in the descriptions
+### Abbreviations commonly used in the descriptions
 
 FSOS		The vellum in each quire has been folded with the flesh-side outside
 
 HSOS		The vellum in each quire has been folded with the hair-side outside
 
-Conventions in transcriptions
+### Conventions in transcriptions
 
 ( )		indicates letters supplied to correct an obvious scribal lapsus calami, most typically the result of a failure to supply a mark of abbreviation when one was appropriate
 
@@ -71,9 +71,10 @@ Conventions in transcriptions
 
 
 
-### Exeter College
+## Exeter College
 
-FORM OF ENTRY
+### FORM OF ENTRY
+
 1. Number.
 2. Abbreviated title; language if not Latin; dating; place of origin if known or deducible on grounds of script, decoration, or other evidence; secundo folio (‘2<sup>o</sup> fo’).
 3. Contents. The normal form is an immediate full description of the contents, but in manuscripts with fore- and endleaves which have a variety of contents the full description is sometimes preceded by a brief summary of these. The loss of medieval flyleaves through later rebinding has, however, greatly reduced the need for this. Descriptions of the main contents vary according to whether the volume is a unit or whether it comprises several sections, perhaps of different dates and origins. In the first case, as in MS 6, separate works are numbered in arabic figures; in the second case, the separate sections are assigned capital letters and subdivisions are numbered in roman figures in round brackets, as in MS 1. In both cases items are numbered or lettered in the order in which they occur in the manuscript, but added items are identified by an asterisk before the number or letter, as in MS 1, in which the first nine items of section C are original but the tenth to thirteenth are added and therefore numbered *x–*xiii, and the whole of section D, with two subsections, are added and therefore numbered *D and *(i) and *(ii).
@@ -83,7 +84,7 @@ FORM OF ENTRY
 7. Bindings. On Exeter bindings see pp. xxiv–xxv above.
 8. History. For Exeter pressmarks and other numbers and marks in the manuscripts see pp. xxv–xxvi above, and for bookplates, p. xxv above.
 
-SIGNS, SYMBOLS, SPECIAL ABBREVIATIONS, AND SPECIAL USES OF TYPE
+### SIGNS, SYMBOLS, SPECIAL ABBREVIATIONS, AND SPECIAL USES OF TYPE
 
     
 `*`
@@ -133,12 +134,11 @@ In a page or folio reference a or b indicates left or right columns respectively
 
 In quoting from manuscripts, the original spelling has been retained. Original punctuation has been simplified by representing the punctus versus and punctus elevatus by a full stop and silently supplying missing stops. Italic type indicates rubrics or, occasionally, headings in a colour other than red.
 
-### Merton College
+## Merton College
 
 
-Conventions
+### (a) Physical description:
 
-(a) Physical description:
 Unless otherwise stated, leaves of manuscripts are of membrane (called 'parchment' where there is a need to mention it).
 
 Measurements of leaf-size are normally followed by dimensions of written space in brackets, taken from the (innermost) bounding lines.  Both sets of measurements are rounded to the nearest 0 or 5.
@@ -159,7 +159,8 @@ Terminology used to describe script is largely that of T. J. Brown, as presented
 
 'Champe' initials' describe the conventional small initials, in gold, on pink and blue backgrounds with white tracery, found in MSS of s. xiv-xv: J. J. G. Alexander, _Medieval Illuminators and their Methods of Work_ (New Haven and London, 1992), p. 26 and pl. 39.
 
-(c) Contents:
+### (c) Contents:
+
 Works are first identified by name of author capitalized and title italicized, representing the standard modern attribution and form.  Authors and titles in inverted commas are as found in the MS.  These are always provided if present.
 
 Normally incipits and explicits are provided, standard formulae such as 'f(ratres) d(ilectissimi)/k(arissimi)', 'd(omini) r(euerendissimi)', 'D(ominus) I(esus) C(hristus)' being abbreviated, pious formulae at the beginning and end of sermons &c. curtailed.  In the case of the very numerous sermons, Schneyer numbers are cited, where available, in lieu of incipit and explicit.  References to other manuscript copies, citing art. numbers, are taken from Schneyer.
@@ -172,11 +173,12 @@ Normally incipits and explicits are provided, standard formulae such as 'f(ratre
 
 (d) Special Merton features:
 
-Bindings:
+### Bindings:
 
 ‘standard Merton s. xvii’: as described above, p. 000.
 
-Chaining:
+### Chaining:
+
 ‘marks of the large iron chain-staple’.  See above, p. 000: two pairs of holes in a straight line, associated with rust stains; usually situated near the foot of the rear board.
 
 ‘marks of the large brass chain-staple’.  Of the same form and in the same position, but associated with verdigris.
