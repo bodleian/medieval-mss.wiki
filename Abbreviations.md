@@ -38,8 +38,8 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | CPPM | | _Clavis patristica pseudepigraphorum medii aevi_ (1990-) |
 | CUL | | Cambridge University Library |
 | Dean & Boulton | | Ruth J. Dean and Maureen B.M. Boulton, _Anglo-Norman literature : a guide to texts and manuscripts_ (London, 1999) | 
-| DNB | | Dictionary of National Biography | 
-| DIMEV  | | The Digital Index of Middle English Verse [http://www.dimev.net/] |
+| DNB | | Dictionary of National Biography, now [Oxford DNB](https://www.oxforddnb.com/)  | 
+| DIMEV  | | [Digital Index of Middle English Verse](http://www.dimev.net/) |
 | DSO  | | _Joannis Duns Scoti doctoris subtilis, ordinis minorum opera omnia. Editio nova juxta editionem Waddingi XII tomos continentem a patribus franciscanis de observantia accurate recognita_, 26 vols. (1891, repr. 1969) | 
 | Emden | BRUC | A. B. Emden, _A Biographical Register of the University of Cambridge to A.D. 1500_, 3 vols. (1963) |
 | Emden | BRUO | A. B. Emden, _A Biographical Register of the University of Oxford to A.D. 1500_, 3 vols. (1957-9) |
@@ -53,6 +53,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Hain | | L. Hain, _Repertorium bibliographicum_, 8 vols. (Stuttgart, 1826-38, repr. Milan, 1948), with Supplement by W. A. Copinger (London, 1895-1902; repr. Milan, 1950) |
 | Hutter | | I. Hutter, _Corpus der byzantinischen Miniaturenhandschriften_ (1977-1997) |
 | ICO | | _Ioannis Chrysostomi Opera Omnia_, ed. S. Gelenius (Basel, 1547) |
+| IMEP | | [Index of Middle English Prose](https://imep.lib.cam.ac.uk/) |
 | IMEV, IMEV(S), NIMEV | | _The Index of Middle English Verse_ (1943), _Supplement_ (1965), _A New Index of Middle English Verse_ (2005) |
 | IPMEP | | R.E. Lewis, N.F. Blake, and A.S.G. Edwards, _The Index of Printed Middle English Prose_ (1985) |
 | ISTC | |  Incunabula Short Title Catalogue (https://data.cerl.org/istc/_search) |
