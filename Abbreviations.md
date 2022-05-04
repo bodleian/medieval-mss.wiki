@@ -36,6 +36,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | CPG | | M. Geerard [et al.], _Clavis patrum Graecorum_, 2nd ed., 6 vols. (Turnhout, 1974-1987) |
 | CPL | | E. Dekkers and E. Gaar, _Clavis patrum Latinorum_, 3rd ed. (Turnhout, 1995) |
 | CPPM | | _Clavis patristica pseudepigraphorum medii aevi_ (1990-) |
+| CSEL | | Corpus Scriptorum Ecclesiasticorum Latinorum | 
 | CUL | | Cambridge University Library |
 | Dean & Boulton | | Ruth J. Dean and Maureen B.M. Boulton, _Anglo-Norman literature : a guide to texts and manuscripts_ (London, 1999) | 
 | DNB | | Dictionary of National Biography, now [Oxford DNB](https://www.oxforddnb.com/)  | 
@@ -84,6 +85,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | VD16 | | Verzeichnis der im deutschen Sprachbereich erschienenen Drucke des 16. Jahrhunderts (https://www.bsb-muenchen.de/sammlungen/historische-drucke/recherche/vd-16/) |
 | Verfasserlexikon | | _Die deutsche Literatur des Mittelalters: Verfasserlexikon_, ed. Kurt Ruh et al. (Berlin, 1978-)  |
 | Walther = WIC| | H. Walther, _Initia carminum ac versuum Medii Aevi posterioris Latinorum_ (Göttingen, 1959; suppl. 1969) |
+| Watson | _DMO_ | Andrew G. Watson, _Catalogue of Dated and Datable Manuscripts c. 435-1600 in Oxford Libraries_ (Oxford, 1984) |
 | Watson | _Savile_ | Andrew G. Watson, _The Manuscripts of Henry Savile of Banke_ (London, 1969) |
 | WZIS | | Wasserzeichen-Informationssystem (https://www.wasserzeichen-online.de) |
 | Zumkeller | | A. Zumkeller, _Manuskripte von Werken der Autoren des Augustiner-Eremitenordens in mitteleuropäischen Bibliotheken_ (1966) |
