@@ -59,6 +59,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | IPMEP | | R.E. Lewis, N.F. Blake, and A.S.G. Edwards, _The Index of Printed Middle English Prose_ (1985) |
 | ISTC | |  Incunabula Short Title Catalogue (https://data.cerl.org/istc/_search) |
 | Jaffé | | P. Jaffé, _Regesta pontificum Romanorum : ab condita ecclesia ad annum post Christum natum MCXCVIII_, 3rd ed., 3 vols (2016-) | 
+| Jolliffe | | P. S. Jolliffe, _A Check-List of Middle English Prose Writings of Spiritual Guidance_ (New York, 1985) |
 | Kaeppeli | | T. Kaeppeli, _Scriptores Ordinis Praedicatorum Medii Aevi_, 4 vols. (Rome, 1970-1993) | 
 | LALME | |  Angus McIntosh, M. L. Samuels, et al., _A Linguistic Atlas of Later Mediaeval English_, 4 vols. (Aberdeen, 1988) |
 | Lambert | | B. Lambert, _Bibliotheca Hieronymiana manuscripta. La tradition manuscrite des œuvres de Saint Jérôme_ (1969-1972) |
