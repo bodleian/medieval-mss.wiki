@@ -68,6 +68,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Lapidge & Sharpe | | Michael Lapidge and Richard Sharpe, _A bibliography of Celtic-Latin literature 400-1200_ (Dublin, 1985) |
 | Laud Exhib | | _An Exhibition of Manuscripts to Commemorate the 400th Anniversary of the Birth of Archbishop Laud 7 October 1573-10 January 1634_ (Oxford, 1973) | 
 | MGH | | Monumenta Germaniae Historica. For the abbreviations for individual series, and links to online volumes, see http://www.mgh.de/dmgh/linking/kuerzel/ |
+| MLGB | | _Medieval Libraries of Great Britain: A List of Surviving Books_, 2nd ed. (1964), [3rd digital edition](http://mlgb3.bodleian.ox.ac.uk/) |
 | OT | | S. J. Ogilvie-Thomson (ed.), The Index of Middle English Prose VIII: Manuscripts Containing Middle English Prose in Oxford College Libraries (Cambridge, 1991) |
 | P&A | | Otto Pächt and J. J. G. Alexander, <i>Illuminated Manuscripts in the Bodleian Library Oxford</i>, 3 vols. (1966-1973); concordance and supplement by B. Barker-Benfield, 1974 |
 | PG | | Patrologia Graeca | 
