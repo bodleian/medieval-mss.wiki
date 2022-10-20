@@ -44,6 +44,8 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | DSO  | | _Joannis Duns Scoti doctoris subtilis, ordinis minorum opera omnia. Editio nova juxta editionem Waddingi XII tomos continentem a patribus franciscanis de observantia accurate recognita_, 26 vols. (1891, repr. 1969) | 
 | Emden | BRUC | A. B. Emden, _A Biographical Register of the University of Cambridge to A.D. 1500_, 3 vols. (1963) |
 | Emden | BRUO | A. B. Emden, _A Biographical Register of the University of Oxford to A.D. 1500_, 3 vols. (1957-9) |
+| eTK | | see TK |
+| eVK | | Linda Ehrsam Voigts and Patricia Deery Kurtz, _Scientific and Medical Writings in Old and Middle English: An Electronic Reference CD_, [revised digital edition (2019)](http://cctr1.umkc.edu/cgi-bin/medievalacademy)  | 
 | GCS || Die Griechischen Christlichen Schriftsteller |
 | Glorieux | Arts. | P. Glorieux, _La Faculté des arts et ses maîtres au XIIIe siècle_ (Paris, 1971) |
 | Glorieux | Théol. | P. Glorieux, _Répertoire des maîtres en théologie de Paris au XIIIe siècle_, 2 vols. (Paris, 1933-4) |
