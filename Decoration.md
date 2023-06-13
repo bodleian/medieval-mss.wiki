@@ -23,8 +23,8 @@ Initials with "fine linear embellishment" (Brown) often in a contrasting colour 
 ## Plain initials
 Initials of a single colour or in the ink of the text.
 
-## Headpieces
+## Headpiece
 
-## Maps
+## Map
 
-## Diagrams
+## Diagram
