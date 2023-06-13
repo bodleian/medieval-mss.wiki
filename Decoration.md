@@ -2,7 +2,7 @@ The web interface allows manuscripts to be filtered according to a high-level cl
 
 The current filters (with notes on their usage) are as follows:
 
-## Miniature
+## Miniature or coloured drawing
 Painted or tinted images, whether part of an original decorative scheme or added.
 
 ## Drawing
