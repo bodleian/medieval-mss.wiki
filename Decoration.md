@@ -11,7 +11,7 @@ Uncoloured drawings or sketches, whether part of an original decorative scheme o
 ## Border
 Painted borders of any type (including for example historiated, inhabited, foliate)
 
-## Historiated initials
+## Historiated initial
 Initials, usually painted, containing identifiable persons or narrative scenes usually related to the text.
 
 ## Decorated initial
