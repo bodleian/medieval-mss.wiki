@@ -73,6 +73,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | P&A | | Otto Pächt and J. J. G. Alexander, <i>Illuminated Manuscripts in the Bodleian Library Oxford</i>, 3 vols. (1966-1973); concordance and supplement by B. Barker-Benfield, 1974 |
 | PG | | Patrologia Graeca | 
 | PL | | Patrologia Latina |
+| PLP | | E. Trapp, ed., _Prosopographisches Lexikon der Palaiologenzeit_, 11 vols (Vienna 1976-91) |
 | PLS | |  _Patrologiae cursus completus a J.P. Migne editus et Parisiis anno Domini 1844 excusus. Series Latina : supplementum_, ed. A. Hamman, 5 vols. (1958-1974) |
 | RGK | | Repertorium Der Griechischen Kopisten 800 - 1600 |
 | Salmon | | P. Salmon, _Les ‘Tituli psalmorum’ des manuscrits latins_ (Rome: Abbaye Saint-Jérôme; Vatican City: Libreria Vaticana, 1959) |
