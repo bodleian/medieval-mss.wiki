@@ -2,6 +2,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 
 | Abbreviation | Abbreviation | Full reference | 
 | --- | --- | --- |
+| <i>AB</i> | | <i>Analecta Bollandiana</i>, 1– (Brussels, 1882– ) |
 | <i>Acta Sanctorum</i> | | J. Bollandus, <i>Acta sanctorum quotquot toto orbe coluntur</i> … (Antwerp, 1643– ) |
 | <i>AHDLMA</i> | | <i>Archives d’histoire doctrinale et littéraire du moyen âge,</i> 1– (Paris, 1926– ) |
 | <i>AL</i> | | <i>Aristoteles Latinus: Codices,</i> ed. G. Lacombe <i>et al.,</i> i (Rome, 1939), ii (Cambridge, 1955), Supplementa altera (Bruges, Paris, 1961) |
