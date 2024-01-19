@@ -5,9 +5,14 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | <i>AB</i> | | <i>Analecta Bollandiana</i>, 1– (Brussels, 1882– ) |
 | ABAW | | Abhandlungen der Bayerischen Akademie der Wissenschaften, phil.-hist. Kl., 1–34 (Munich, 1835–1928), NF 1– (1929ff.)|
 | <i>Acta Sanctorum</i> | | J. Bollandus, <i>Acta sanctorum quotquot toto orbe coluntur</i> … (Antwerp, 1643– ) |
+| <i>AFH</i> | | <i>Archivum Franciscanum historicum</i>, 1– (Quaracchi, 1908– ) |
+| <i>AFP</i> | | <i>Archivum Fratrum Praedicatorum</i>, 1– (Rome, 1931– ) |
+| <i>AH<i> | | <i>Analecta hymnica medii aevi</i>, eds G. M. Dreves et al., 55 vols (Leipzig, 1886–1922) |
 | <i>AHDLMA</i> | | <i>Archives d’histoire doctrinale et littéraire du moyen âge,</i> 1– (Paris, 1926– ) |
 | <i>AL</i> | | <i>Aristoteles Latinus: Codices,</i> ed. G. Lacombe <i>et al.,</i> i (Rome, 1939), ii (Cambridge, 1955), Supplementa altera (Bruges, Paris, 1961) |
 | Alexander and Temple | | J.J.G. Alexander and E. Temple, <i>Illuminated Manuscripts in Oxford College Libraries, the University Archives and the Taylor Institution</i> (Oxford, 1985) |
+| <i>ALMA</i> | | <i>Archivum Latinitatis Medii Aevi</i>, 1– (Paris, 1924– ) |
+| <i>AnOCist</i> | | <i>Analecta sacri ordinis Cisterciensis</i>, vols 1– (Rome, 1945– ) |
 | <i>AO</i> | | J. Foster, <i>Alumni Oxonienses, early series,</i> 4 vols. (Oxford, 1891–2) |
 | Bale, <i>Index</i> | | John Bale, <i>Index Britanniae scriptorum: John Bale’s Index of British and Other Writers,</i> ed. R. L. Poole and M. Bateson (Oxford, 1902), repr. with an introduction by C. Brett and J. P. Carley (Cambridge, 1990) |
 | BAV | | Biblioteca Apostolica Vaticana |
