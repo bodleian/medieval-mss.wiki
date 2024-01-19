@@ -62,18 +62,28 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | eTK | | L. Thorndike and P. Kibre, _A catalogue of incipits of mediaeval scientific writings in Latin_, 2nd ed (London, 1963); online: <http://hdl.handle.net/2027/heb.31355>; electronic edition: <http://cctr1.umkc.edu/cgi-bin/medievalacademy> (e.g. [eTK 0447A](https://cctr1.umkc.edu/find/$db=eTK&ms=0447A), column number with added letters for entries)  |
 | eVK | | Linda Ehrsam Voigts and Patricia Deery Kurtz, _Scientific and Medical Writings in Old and Middle English: An Electronic Reference CD_, [revised digital edition (2019)](http://cctr1.umkc.edu/cgi-bin/medievalacademy)  | 
 | Frere | | W. H. Frere, <i>Bibliotheca musico-liturgica: a descriptive handlist of the musical and Latin-liturgical MSS. of the Middle Ages preserved in the libraries of Great Britain and Ireland</i>, 2 vols (London, 1901–1932) |
-| Friedberg | | E. Friedberg, Corpus iuris canonici, 2 vols (Leipzig, 21879 & 1881; repr. Graz, 1955) |
+| Friedberg | | E. Friedberg, Corpus iuris canonici, 2 vols (Leipzig, 1879 & 1881; repr. Graz, 1955) |
 | GCS || Die Griechischen Christlichen Schriftsteller |
 | Glorieux | Arts. | P. Glorieux, _La Faculté des arts et ses maîtres au XIIIe siècle_ (Paris, 1971) |
 | Glorieux | Migne | P. Glorieux, <i>Pour revaloriser Migne. Tables rectificatives</i>, Mélanges de science religieuse 9, Cahier supplémentaire (Lille, 1952) |   
 | Glorieux | Quodl. | P. Glorieux, <i>La littérature quodlibétique (de 1260 à 1320)</i>, 2 vols, Bibliothèque Thomiste 5 & 21 (Paris, 1925 & 1935) |
 | Glorieux | Théol. | P. Glorieux, _Répertoire des maîtres en théologie de Paris au XIIIe siècle_, 2 vols. (Paris, 1933-4) |
+| <i>Glossenhandschriften</i> | | R. Bergmann & S. Stricker, <i>Katalog der althochdeutschen und altsächsischen Glossenhandschriften. Band III: Teil C. Katalog Nr. 493–779 </i> (Berlin & New York, 2005)|
+| Gómez, <i>Catálogo</i> | | E. Gómez, ‘Catálogo de los Manuscritos de escritores dominicos en la Universidad de Oxford’, <i>Ciencia tomista</i>, 23 (Salamanca, 1931) 53–68 |
 | Goy | | Rudolf Goy, _Die Überlieferung der Werke Hugos von St Viktor_ (Stuttgart, 1976) |
 | Grégoire | | R. Grégoire, _Homéliaires liturgiques médiévaux : analyse de manuscrits_ (Spoleto, 1980) |
 | GW | | Gesamtkatalog der Wiegendrucke (https://www.gesamtkatalogderwiegendrucke.de/) |
 | Heawood | | Edward Heawood, _Watermarks mainly of the 17th and 18th centuries_. Hilversum (The Paper Publications Society) 1950 (Monumenta Chartae Papyraceae, vol. I). |
 | Hain | | L. Hain, _Repertorium bibliographicum_, 8 vols. (Stuttgart, 1826-38, repr. Milan, 1948), with Supplement by W. A. Copinger (London, 1895-1902; repr. Milan, 1950) |
+| De Hamel, <i>Glossed books</i> | | C. F. R. de Hamel, <i>Glossed books of the bible and the origins of the Paris booktrade</i> (Woodbridge, 1984)|
+| Hamesse | | J. Hamesse & S. Szyller, <i>Repertorium initiorum manuscriptorum Latinorum medii aevi</i>, 4 vols, Textes et études du moyen âge 42, 1–42, 4 (Louvain-la-Neuve, 2007–2010) |
+| Hardy, <i>Materials</i> | | T. D. Hardy, <i>Descriptive Catalogue of materials relating to the history of Great Britain and Ireland to the end of the reign of Henry VII</i>, 3 vols in 4, RS 26 (1862–1871) |
+| Hartmann, <i>LD</i> | | C. Cardelle de Hartmann, <i>Lateinische Dialoge 1200–1400. Literaturhistorische Studie und Repertorium</i>, Mittellateinische Studien und Texte 37 (Leiden & Boston, 2007) |
+| Hauréau | <i>Initia</i> | B. Hauréau, <i>Initia operum scriptorum Latinorum medii potissimum aevi ex codicibus manuscriptis et libris impressis alphabetice digessit</i>, 6 vols, 2 vols appendices (A. G. Schmeller & G. Meyer) (Turnhout, [1973–1974]) |
+| Hauréau | <i>Notices et extraits</i> | B. Hauréau, <i>Notices et extraits de quelques manuscrits latins de la Bibliothèque Nationale</i>, 6 vols (Paris, 1890–1893, repr. Farnborough, 1967) |
 | Hutter | | I. Hutter, _Corpus der byzantinischen Miniaturenhandschriften_ (1977-1997) |
+| <i>ICL</i> | | D. Schaller & E. Könsgen, <i>Initia carminum Latinorum saeculo undecimo antiquiorum: bibliographisches Repertorium für die lateinische Dichtung der Antike und des frühen Mittelalters</i> (Göttingen, 1977) |
+| <i>ICL suppl.</i> | | D. Schaller & T. Klein, <i>Initia carminum Latinorum saeculo undecimo antiquiorum: bibliographisches Repertorium für die lateinische Dichtung der Antike und des früheren Mittelalters</i>. Suppl.-Bd. (Göttingen, 2005) |
 | ICO | | _Ioannis Chrysostomi Opera Omnia_, ed. S. Gelenius (Basel, 1547) |
 | IMEP | | [Index of Middle English Prose](https://imep.lib.cam.ac.uk/) |
 | IMEV, IMEV(S), NIMEV | | _The Index of Middle English Verse_ (1943), _Supplement_ (1965), _A New Index of Middle English Verse_ (2005) |
@@ -82,19 +92,44 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Jaffé | | P. Jaffé, _Regesta pontificum Romanorum : ab condita ecclesia ad annum post Christum natum MCXCVIII_, 3rd ed., 3 vols (2016-) | 
 | Jolliffe | | P. S. Jolliffe, _A Check-List of Middle English Prose Writings of Spiritual Guidance_ (New York, 1985) |
 | Kaeppeli | | T. Kaeppeli, _Scriptores Ordinis Praedicatorum Medii Aevi_, 4 vols. (Rome, 1970-1993) | 
+| Kenney, <i>Sources</i> | | J. F. Kenney, <i>The sources for the early history of Ireland: ecclesiastical. An introduction and guide</i> (Dublin, 1997 (the latest repr. of the 2nd ed. 1966 & 1968)) |
+| Krämer, <i>Handschriftenerbe</i> | | S. Krämer (with M. Bernhard for vol. 3), <i>Handschriftenerbe des deutschen Mittelalters</i>, 3 vols, MBKDS Ergänzungsband 1 (Munich, 1989–1990) |
+| Kuttner, <i>Repertorium</i> | | S. Kuttner, <i>Repertorium der Kanonistik (1140–1234)</i>, Studi e testi 71 (Vatican City, 1937; repr. Modena, 1981) |
 | LALME | |  Angus McIntosh, M. L. Samuels, et al., _A Linguistic Atlas of Later Mediaeval English_, 4 vols. (Aberdeen, 1988) |
 | Lambert | | B. Lambert, _Bibliotheca Hieronymiana manuscripta. La tradition manuscrite des œuvres de Saint Jérôme_ (1969-1972) |
 | Lapidge & Sharpe | | Michael Lapidge and Richard Sharpe, _A bibliography of Celtic-Latin literature 400-1200_ (Dublin, 1985) |
 | Laud Exhib | | _An Exhibition of Manuscripts to Commemorate the 400th Anniversary of the Birth of Archbishop Laud 7 October 1573-10 January 1634_ (Oxford, 1973) | 
+| <i>LexMA</i> | | <i>Lexikon des Mittelalters</i>, 9 vols, with index vol. (Munich & Zurich, 1977–1999) |
+| Little | | A. G. Little, <i>Initia operum Latinorum quae saeculis xiii. xiv. xv. attribuuntur secundum ordinem alphabeti disposita</i>, Publications of the University of Manchester. Historical Series 2 (Manchester, 1904) |
+| <i>LThK</i> | | <i>Lexikon für Theologie und Kirche</i>, 3rd revised edition, eds W. Kasper et al., 11 vols (Freiburg, etc., 1993–2001) |
+| Maggioni | | G. P. Maggioni (ed.), <i>Iacopo da Varazze, Legenda aurea</i>. Edizione critica, 2 vols, Millennio Medievale 6, Testi 3 (Florence, 1998) |
+| Mairhofer | <i>MSS Mainz</i> | Daniela Mairhofer, <i>Medieval Manuscripts from the Mainz Charterhouse in the Bodleian Library, Oxford: A Descriptive Catalogue</i> (Oxford, 2018) |
+| Mairhofer | <i>MSS Würzburg</i> | Daniela Mairhofer, <i>Medieval manuscripts from Würzburg in the Bodleian Library, Oxford</i> (Oxford, 2014) |
+| <i>MBVP</i> | | P. Despont et al. (ed.), <i>Maxima bibliotheca veterum patrum, et antiquorum scriptorum ecclesiasticorum ...</i>, 28 vols (Lyon, etc., 1677–1707) |
 | MGH | | Monumenta Germaniae Historica. For the abbreviations for individual series, and links to online volumes, see http://www.mgh.de/dmgh/linking/kuerzel/ |
+| Michaud-Quantin, <i>Sommes</i> | | P. Michaud-Quantin, <i>Sommes de casuistique et manuels de confession au moyen âge (XII–XVI siècles)</i>, Analecta mediaevalia Namurcensia 13 (Louvain, etc., 1962) |
+| <i>Miscellanea Agostiniana</i> | | <i>Miscellanea Agostiniana: testi e studi, pubblicati a cura dell’Ordine Eremitano di S. Agostino nel xv centenario dalla morte del Santo Dottore</i>, 2 vols (Rome, 1930 & 1931) |
 | MLGB | | _Medieval Libraries of Great Britain: A List of Surviving Books_, 2nd ed. (1964), [3rd digital edition](http://mlgb3.bodleian.ox.ac.uk/) |
+| <i>MMBL</i> | | N. R. Ker, <i>Medieval manuscripts in British libraries</i>, 4 vols (Oxford, 1969–1992) |
+| Mohan | | G. E. Mohan, <i>Initia operum Franciscalium (XIII–XV s.)</i>, suppl. to Franciscan Studies 35–38 (1975–1978) |
+| Mone, <i>Hymnen</i> | | F. J. Mone, <i>Lateinische Hymnen des Mittelalters, aus Handschriften herausgegeben und erklärt</i>, 3 vols (Freiburg i. Br., 1853, 1854 & 1855) |
+| OCT | | Oxford Classical Texts (Oxford, 1900– ) |
+| <i>ODCC</i> | | <i>The Oxford dictionary of the Christian Church</i>, ed. F. L. Cross & E. A. Livingstone (Oxford, 1997, rev. 2005) |
+| OECS | | Oxford Early Christian Studies (Oxford, 1993– ) |
+| OECT | | Oxford Early Christian Texts (Oxford, 1971– ) |
+| OMT | | Oxford Medieval Texts (Oxford, 1967– ) |
 | OT | | S. J. Ogilvie-Thomson (ed.), The Index of Middle English Prose VIII: Manuscripts Containing Middle English Prose in Oxford College Libraries (Cambridge, 1991) |
 | P&A | | Otto Pächt and J. J. G. Alexander, <i>Illuminated Manuscripts in the Bodleian Library Oxford</i>, 3 vols. (1966-1973); concordance and supplement by B. Barker-Benfield, 1974 |
+| Palmer | <i>Zisterzienser</i> | N. F. Palmer, <i>Zisterzienser und ihre Bücher. Die mittelalterliche Bibliotheksgeschichte von Kloster Eberbach im Rheingau unter besonderer Berücksichtigung der in Oxford und London aufbewahrten Handschriften</i> (Regensburg, 1998) |
 | PG | | Patrologia Graeca | 
+| Piccard | | G. Piccard, <i>Wasserzeichen</i>, Veröffentlichungen der Staatlichen Archivverwaltung Baden-Württemberg, 17 vols in 25 (Stuttgart, 1961–1997) |
 | PL | | Patrologia Latina |
 | PLP | | E. Trapp, ed., _Prosopographisches Lexikon der Palaiologenzeit_, 11 vols (Vienna 1976-91) |
 | PLS | |  _Patrologiae cursus completus a J.P. Migne editus et Parisiis anno Domini 1844 excusus. Series Latina : supplementum_, ed. A. Hamman, 5 vols. (1958-1974) |
+| <i>Préfaces</i> | | D. de Bruyne (ed.), <i>Préfaces de la Bible latine</i> (Namur, 1920) |
 | RGK | | Repertorium Der Griechischen Kopisten 800 - 1600 |
+| Quétif–Échard, <i>SOP</i> | | J. Quétif & J. Échard, <i>Scriptores ordinis paedicatorum recensiti, notisque historicis et criticis illustrati …</i>, 2 vols (Paris, 1719 & 1721; repr. New York, 1959–1961) |
+| <i>RS</i> | <i>Rolls Series</i> | <i>Rerum Britannicarum medii aevi scriptores</i>, or Chronicles and Memorials of Great Britain and Ireland during the Middle Ages, ‘published under the direction of the Master of the Rolls’ [and hence known as the Rolls Series], 99 vols in 259 (London, 1858–1911, 1965) |
 | Salmon | | P. Salmon, _Les ‘Tituli psalmorum’ des manuscrits latins_ (Rome: Abbaye Saint-Jérôme; Vatican City: Libreria Vaticana, 1959) |
 | SAO | | _Sancti Anselmi Opera_, ed. F. S. Schmitt, 6 vols in 2, 1968 |
 | SBO | | _Sancti Bernardi Opera_, ed. J. Leclerq, C. H. Talbot, H. M. Rochais, 8 vols. (1957-77) |
@@ -102,14 +137,22 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Schneyer | |  Johannes Baptist Schneyer [et al.], _Repertorium der lateinischen Sermones des Mittelalters für die Zeit von 1150-1350_, 11 vols. (1969-1990) |
 | Schulte | | J. F. Schulte, _Die geschichte der quellen und literatur de canonischen rechts von Gratian bis auf die Gegenwart_, 3 vols. in 4 (Stuttgart, 1875-1880) |
 | Sharpe | _Handlist_ | R. Sharpe, _A Handlist of the Latin Writers of Great Britain and Ireland before 1540_ (Turnhout, 1997); ‘Additions and Corrections (1997-2001)’, _Publications of the Journal of Medieval Latin_ 1 (2001), 913-44 |
+| Shooner | | H. V. Shooner, <i>Codices manuscripti operum Thomae de Aquino</i>, vols 1 & 2 (vol. 1 with H. F. Dondaine), Editores operum sancti Thomae de Aquino 2 & 3 (Rome, 1967 & 1973); vol. 3 (Montréal & Paris, 1985) |
 | SK | |  D. Schaller and E. Könsgen, _Initia carminum Latinorum saeculo undecimo antiquiorum_  (1977) [[digitized](http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00050039-8)] |
+| Smalley, <i>Gospels</i> | | B. Smalley, <i>The Gospels in the schools, c. 1100 – c. 1280</i>, History series (Hambledon Press) 41 (London & Ronceverte, 1985) |
 | Stegmüller | _Sent._ | F. Stegmüller, _Repertorium commentariorum in Sententias Petri Lombardi_, 2 vols. (Würzburg, 1947); supplement by V. Doucet, Quaracchi, 1954 |
 | Stegmüller |  | F. Stegmüller, _Repertorium Biblicum Medii Aevi_, 11 vols. (Madrid, 1940 [recte 1950] - 1980) [vols. 8-11 by V. Reinhardt] online: http://www.repbib.uni-trier.de/cgi-bin/rebihome.tcl |
+| <i>STO</i> | | <i>S. Thomae Aquinatis opera omnia iussu impensaque Leonis XIII P. M. edita</i>, 1– (Rome, 1882– ); vol. 1, 2nd ed. (Rome, 1989) |
+| <i>StSG</i> | | E. Steinmeyer & E. Sievers (ed.), <i>Die althochdeutschen Glossen</i>, 5 vols (Berlin, 1879–1922) |
+| Szirmai | | J. A. Szirmai, <i>The archaeology of medieval bookbinding</i> (Aldershot, etc., 1999) |
+| Thorndike & Kibre | | L. Thorndike & P. Kibre, <i>A catalogue of incipits of mediaeval scientific writings in Latin</i>, 2nd ed., The Mediaeval Academy of America Publication 29 (London, 1963) |
 | USTC | | Universal Short Title Catalogue (https://www.ustc.ac.uk/) |
 | VD16 | | Verzeichnis der im deutschen Sprachbereich erschienenen Drucke des 16. Jahrhunderts (https://www.bsb-muenchen.de/sammlungen/historische-drucke/recherche/vd-16/) |
 | Verfasserlexikon | | _Die deutsche Literatur des Mittelalters: Verfasserlexikon_, ed. Kurt Ruh et al. (Berlin, 1978-)  |
 | Walther = WIC| | H. Walther, _Initia carminum ac versuum Medii Aevi posterioris Latinorum_ (Göttingen, 1959; suppl. 1969) |
+| Walther | <i>Proverbia (nov. ser.)</i> | H. Walther, <i>Proverbia sententiaeque Latinitatis medii aevi: Lateinische Sprichwörter und Sentenzen des Mittelalters in alphabetischer Anordnung</i>, 5 vols, Carmina medii aevi posterioris Latina II/1–5 (Göttingen, 1963–1967); nov. ser.: 3 vols, Carmina medii aevi ... II/7–9 (Göttingen, 1982–1986) |
 | Watson | _DMO_ | Andrew G. Watson, _Catalogue of Dated and Datable Manuscripts c. 435-1600 in Oxford Libraries_ (Oxford, 1984) |
 | Watson | _Savile_ | Andrew G. Watson, _The Manuscripts of Henry Savile of Banke_ (London, 1969) |
+| Welter, <i>L’exemplum</i> | | J.-Th. Welter, <i>L’exemplum dans la littérature religieuse et didactique du moyen âge</i> (Geneva, 1973, repr. of Paris-Toulouse, 1927) |
 | WZIS | | Wasserzeichen-Informationssystem (https://www.wasserzeichen-online.de) |
 | Zumkeller | | A. Zumkeller, _Manuskripte von Werken der Autoren des Augustiner-Eremitenordens in mitteleuropäischen Bibliotheken_ (1966) |
