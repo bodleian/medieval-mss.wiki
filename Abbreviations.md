@@ -15,6 +15,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | <i>AnOCist</i> | | <i>Analecta sacri ordinis Cisterciensis</i>, vols 1– (Rome, 1945– ) |
 | <i>AO</i> | | J. Foster, <i>Alumni Oxonienses, early series,</i> 4 vols. (Oxford, 1891–2) |
 | Bale, <i>Index</i> | | John Bale, <i>Index Britanniae scriptorum: John Bale’s Index of British and Other Writers,</i> ed. R. L. Poole and M. Bateson (Oxford, 1902), repr. with an introduction by C. Brett and J. P. Carley (Cambridge, 1990) |
+| <i>BAMAT</i> | | J.-P. Rothschild et al., <i>Bibliographie annuelle du moyen âge tardif: auteurs et textes latins</i>, 1– (Paris & Turnhout, 1991– ) |
 | BAV | | Biblioteca Apostolica Vaticana |
 | BHG | | _Bibliotheca hagiographica Graeca_, 3rd ed., 3 vols. (Brussels, 1957) |
 | BHL | | _Bibliotheca hagiographica latina_, 2 vols. (Brussels, 1898-1901); suppl. Brussels, 1986 |
@@ -33,6 +34,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Bruyne | | D. de Bruyne, _Préfaces de la Bible latine_ (Namur: Auguste Godenne, 1920) |
 | BSB | | Bayerische Staatsbibliothek, Munich |
 | Bursill-Hall, <i>Census</i> | | G. L. Bursill-Hall, <i>A Census of Medieval Latin Grammatical Manuscripts</i> (Stuttgart, 1981) |
+| <i>CALMA</i> | | <i>Compendium Auctorum Latinorum Medii Aevi</i>, eds M. Lapidge et al., vol. 1– (Florence, 2000– )|
 | Cameron | | Angus Cameron, `A List of Old English Texts' in _A Plan for the Dictionary of Old English_, ed. R. Frank and A. Cameron (Toronto: University of Toronto Press, 1973), pp. 25-306; online: https://tapor.library.utoronto.ca/doe/#listoftext | 
 | CBMLC | | Corpus of British Medieval Library Catalogues |
 | CCCM | | Corpus Christianorum, Continuatio Medievalis |
@@ -43,18 +45,28 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | CPG | | M. Geerard [et al.], _Clavis patrum Graecorum_, 2nd ed., 6 vols. (Turnhout, 1974-1987) |
 | CPL | | E. Dekkers and E. Gaar, _Clavis patrum Latinorum_, 3rd ed. (Turnhout, 1995) |
 | CPPM | | _Clavis patristica pseudepigraphorum medii aevi_ (1990-) |
+| <i>CPTMA</i> | | <i>Corpus Philosophorum Teutonicorum Medii Aevi</i>, 1– (Hamburg, 1977– ) |
 | CSEL | | Corpus Scriptorum Ecclesiasticorum Latinorum | 
 | CUL | | Cambridge University Library |
+| <i>DA</i> | | <i>Deutsches Archiv für Geschichte des Mittelalters</i> (1–7 (Münster, 1937–1944)); 8ff. (1950/1951– ): Deutsches Archiv für Erforschung des Mittelalters |
 | Dean & Boulton | | Ruth J. Dean and Maureen B.M. Boulton, _Anglo-Norman literature : a guide to texts and manuscripts_ (London, 1999) | 
+| van Dijk | | S. J. P. van Dijk, <i>Handlist of the Latin liturgical manuscripts in the Bodleian Library Oxford</i>, 7 vols in 8 (unpublished typescript 1957–1960) |
 | DNB | | Dictionary of National Biography, now [Oxford DNB](https://www.oxforddnb.com/)  | 
 | DIMEV  | | [Digital Index of Middle English Verse](http://www.dimev.net/) |
+| <i>DS</i> | | <i>Dictionnaire de spiritualité</i>, eds M. Viller et al., 1–17 vols (including index) (Paris, 1932–1995) |
 | DSO  | | _Joannis Duns Scoti doctoris subtilis, ordinis minorum opera omnia. Editio nova juxta editionem Waddingi XII tomos continentem a patribus franciscanis de observantia accurate recognita_, 26 vols. (1891, repr. 1969) | 
+| DTM | | <i>Deutsche Texte des Mittelalters</i>, 1– (Berlin, 1904– ) |
+| EETS | | <i>Early English Text Society</i>, Original Series 1– (London, 1864– ) |
 | Emden | BRUC | A. B. Emden, _A Biographical Register of the University of Cambridge to A.D. 1500_, 3 vols. (1963) |
 | Emden | BRUO | A. B. Emden, _A Biographical Register of the University of Oxford to A.D. 1500_, 3 vols. (1957-9) |
 | eTK | | L. Thorndike and P. Kibre, _A catalogue of incipits of mediaeval scientific writings in Latin_, 2nd ed (London, 1963); online: <http://hdl.handle.net/2027/heb.31355>; electronic edition: <http://cctr1.umkc.edu/cgi-bin/medievalacademy> (e.g. [eTK 0447A](https://cctr1.umkc.edu/find/$db=eTK&ms=0447A), column number with added letters for entries)  |
 | eVK | | Linda Ehrsam Voigts and Patricia Deery Kurtz, _Scientific and Medical Writings in Old and Middle English: An Electronic Reference CD_, [revised digital edition (2019)](http://cctr1.umkc.edu/cgi-bin/medievalacademy)  | 
+| Frere | | W. H. Frere, <i>Bibliotheca musico-liturgica: a descriptive handlist of the musical and Latin-liturgical MSS. of the Middle Ages preserved in the libraries of Great Britain and Ireland</i>, 2 vols (London, 1901–1932) |
+| Friedberg | | E. Friedberg, Corpus iuris canonici, 2 vols (Leipzig, 21879 & 1881; repr. Graz, 1955) |
 | GCS || Die Griechischen Christlichen Schriftsteller |
 | Glorieux | Arts. | P. Glorieux, _La Faculté des arts et ses maîtres au XIIIe siècle_ (Paris, 1971) |
+| Glorieux | Migne | P. Glorieux, <i>Pour revaloriser Migne. Tables rectificatives</i>, Mélanges de science religieuse 9, Cahier supplémentaire (Lille, 1952) |   
+| Glorieux | Quodl. | P. Glorieux, <i>La littérature quodlibétique (de 1260 à 1320)</i>, 2 vols, Bibliothèque Thomiste 5 & 21 (Paris, 1925 & 1935) |
 | Glorieux | Théol. | P. Glorieux, _Répertoire des maîtres en théologie de Paris au XIIIe siècle_, 2 vols. (Paris, 1933-4) |
 | Goy | | Rudolf Goy, _Die Überlieferung der Werke Hugos von St Viktor_ (Stuttgart, 1976) |
 | Grégoire | | R. Grégoire, _Homéliaires liturgiques médiévaux : analyse de manuscrits_ (Spoleto, 1980) |
