@@ -87,7 +87,7 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | ICO | | _Ioannis Chrysostomi Opera Omnia_, ed. S. Gelenius (Basel, 1547) |
 | IMEP | | [Index of Middle English Prose](https://imep.lib.cam.ac.uk/) |
 | IMEV, IMEV(S), NIMEV | | _The Index of Middle English Verse_ (1943), _Supplement_ (1965), _A New Index of Middle English Verse_ (2005) |
-| IPMEP | | R.E. Lewis, N.F. Blake, and A.S.G. Edwards, _The Index of Printed Middle English Prose_ (1985) |
+| IPMEP | | R.E. Lewis, N.F. Blake, and A.S.G. Edwards, _The Index of Printed Middle English Prose_ (1985); Ralph Hanna, 'Extending the Index of Printed Middle English Prose', _The Medieval Journal_ 9/1 (2019), 41-107 |
 | ISTC | |  Incunabula Short Title Catalogue (https://data.cerl.org/istc/_search) |
 | Jaffé | | P. Jaffé, _Regesta pontificum Romanorum : ab condita ecclesia ad annum post Christum natum MCXCVIII_, 3rd ed., 3 vols (2016-) | 
 | Jolliffe | | P. S. Jolliffe, _A Check-List of Middle English Prose Writings of Spiritual Guidance_ (New York, 1985) |
