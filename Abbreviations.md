@@ -5,27 +5,46 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | <i>AB</i> | | <i>Analecta Bollandiana</i>, 1– (Brussels, 1882– ) |
 | ABAW | | Abhandlungen der Bayerischen Akademie der Wissenschaften, phil.-hist. Kl., 1–34 (Munich, 1835–1928), NF 1– (1929ff.)|
 | <i>Acta Sanctorum</i> | | J. Bollandus, <i>Acta sanctorum quotquot toto orbe coluntur</i> … (Antwerp, 1643– ) |
+| Adams | | H. M. Adams, _Catalogue of Books Printed on the Continent of Europe, 1501–1600, in Cambridge Libraries_, 2 vols (Cambridge 1967) [cited by no.] |
 | <i>AFH</i> | | <i>Archivum Franciscanum historicum</i>, 1– (Quaracchi, 1908– ) |
 | <i>AFP</i> | | <i>Archivum Fratrum Praedicatorum</i>, 1– (Rome, 1931– ) |
 | <i>AH<i> | | <i>Analecta hymnica medii aevi</i>, eds G. M. Dreves et al., 55 vols (Leipzig, 1886–1922) |
 | <i>AHDLMA</i> | | <i>Archives d’histoire doctrinale et littéraire du moyen âge,</i> 1– (Paris, 1926– ) |
 | <i>AL</i> | | <i>Aristoteles Latinus: Codices,</i> ed. G. Lacombe <i>et al.,</i> i (Rome, 1939), ii (Cambridge, 1955), Supplementa altera (Bruges, Paris, 1961) |
 | Alexander and Temple | | J.J.G. Alexander and E. Temple, <i>Illuminated Manuscripts in Oxford College Libraries, the University Archives and the Taylor Institution</i> (Oxford, 1985) |
+| Allen, _Rolle_ | | H. E. Allen, _Writings ascribed to Richard Rolle, Hermit of Hampole_ (New York/Oxford 1927) |
 | <i>ALMA</i> | | <i>Archivum Latinitatis Medii Aevi</i>, 1– (Paris, 1924– ) |
+| AMO | | _Sancti doctoris ecclesiae Alberti Magni opera omnia_, ed. B. Geyer & others 1– (Münster 1951– ) |
 | <i>AnOCist</i> | | <i>Analecta sacri ordinis Cisterciensis</i>, vols 1– (Rome, 1945– ) |
+| ANTS | |	Anglo-Norman Texts Society  (Oxford, London 1939– ) |
 | <i>AO</i> | | J. Foster, <i>Alumni Oxonienses, early series,</i> 4 vols. (Oxford, 1891–2) |
+| Athenae Oxonienses	| | Anthony à Wood, _Athenae Oxonienses. An exact history of all the writers and bishops who have had their education in the University of Oxford. To which are added the fasti, or annals of the said university_, 3rd edn with additions, and a continuation by P. Bliss, 4 vols (London 1813–20) |
+| BAA | | British Archaeological Association |
+| Baker, _English Legal Manuscripts_ | | J. H. Baker, _A Catalogue of English Legal Manuscripts in Cambridge University Library_ (Woodbridge 1996) |
+| Bale, _Catalogus_ | |	J. Bale, _Scriptorum illustrium maioris Brytanniae . . . Catalogus_, 2 vols (Basel 1557/repr. Farnborough 1971) |
 | Bale, <i>Index</i> | | John Bale, <i>Index Britanniae scriptorum: John Bale’s Index of British and Other Writers,</i> ed. R. L. Poole and M. Bateson (Oxford, 1902), repr. with an introduction by C. Brett and J. P. Carley (Cambridge, 1990) |
 | <i>BAMAT</i> | | J.-P. Rothschild et al., <i>Bibliographie annuelle du moyen âge tardif: auteurs et textes latins</i>, 1– (Paris & Turnhout, 1991– ) |
+| Baur | | 	L. Baur, _Die philosophischen Werke des Robert Grosseteste, Bischofs von Lincoln_, BGPM 9 (1912) |
 | BAV | | Biblioteca Apostolica Vaticana |
+| _BGPM_	| | _Beiträge zur Geschichte der Philosophie des Mittelalters_ 1–26 (Münster 1891–1928); continued as BGPTM |
+| _BGPTM_	| | _Beiträge zur Geschichte der Philosophie und Theologie des Mittelalters_ 27–42, new ser. 1– (Münster 1928– ) |
 | BHG | | _Bibliotheca hagiographica Graeca_, 3rd ed., 3 vols. (Brussels, 1957) |
 | BHL | | _Bibliotheca hagiographica latina_, 2 vols. (Brussels, 1898-1901); suppl. Brussels, 1986 |
+| _BIHR_ | |  	_Bulletin of the Institute of Historical Research_ 1–59 (London 1923–86); continued as _Historical Research_ 60– (1987– ) |
 | BL | | British Library, London |
 | Bloomfield | | M. W. Bloomfield <i>et al., Incipits of Latin Works on the Vices and Virtues, 1100–1500 A. D.</i> (Cambridge, Mass., 1979) |
 | <i>BLR</i> | | <i>Bodleian Library Record,</i> 1– (Oxford, 1939– ) |
 | <i>BMC</i> | | British Museum, <i>Catalogue of Books Printed in the Fifteenth Century now in the British Museum,</i> 12 vols. (London, 1908–85) |
+|BM _Cat. French_ ||	H. Thomas, A. F. Johnson, & A. G. Macfarlane, _Short-Title Catalogue of Books Printed in France and of French Books Printed in Other Countries from 1470 to 1600 in the British Museum_ (London 1924)|
+|BM _Cat. German_ ||	A. F. Johnson & V. Scholderer, _Short-title Catalogue of Books Printed in the German-speaking Countries and German Books Printed in Other Countries, from 1455 to 1600 now in the British Museum_ (London 1962); Supplement by D. Paisey (London 1990)|
+|BM _Cat. Italy_ ||	A. F. Johnson, V. Scholderer & D. A. Clark, _Short-title Catalogue of Books Printed in Italy and of Italian Books Printed in Other Countries from 1465 to 1600 now in the British Museum_ (London 1958) |
+|BM _Cat. Rom._ ||	H. L. D. Ward & J. A. Herbert, _Catalogue of Romances in the Department of Manuscripts in the British Museum_, 3 vols (London 1883–1910)|
+| BM _Cat. Royal_| |	G. F. Warner & J. P. Gilson, _British Museum: Catalogue of Western Manuscripts in the Old Royal and King’s Collections_, 4 vols (London 1921) |
 | BnF | | Bibliothèque nationale de France, Paris |
 | Boase<sup>1</sup> | | C. W. Boase, <i>Register of the Rectors and Fellows … of Exeter College Oxford with Illustrative Documents and a History of the College,</i> 2 vols. (Oxford, 1879, 1894) |
 | Boase<sup>2</sup> | | C. W. Boase, <i>Registrum collegii Exoniensis</i> …, new edn., OHS, 27 (Oxford, 1894) |
+|Bod-inc ||	A. Coates, K. Jensen & others, _A Catalogue of Books Printed in the Fifteenth Century now in the Bodleian Library_, 6 vols (Oxford 2005)|
+|Bodl. ||	Bodleian Library, Oxford |
 | Briquet | |  C-M Briquet, ed. Allan Stevenson, _Les filigranes: Dictionnaire historique des marques du papier des leur apparition vers 1292 jusqu'en 1600: A Facsimile of the 1907 edition with supplementary material contributed by a number of scholars_, 4 vols. (Amsterdam, 1968)  |
 | <i>BRUC</i> | | A. B. Emden, <i>A Biographical Register of the University of Cambridge to 1500</i> (Cambridge, 1963) |
 | <i>BRUO</i> | | A. B. Emden, <i>A Biographical Register of the University of Oxford to A. D. 1500</i> (Oxford, 1957–9) |
@@ -33,7 +52,9 @@ This table provides a key to the most commonly used abbreviations in the catalog
 | Brou | | D. L. Brou, _The psalter collects from V–VIth century sources (Three Series)_, Henry Bradshaw Society 83 (London: Henry Bradshaw Society, 1949) |
 | Bruyne | | D. de Bruyne, _Préfaces de la Bible latine_ (Namur: Auguste Godenne, 1920) |
 | BSB | | Bayerische Staatsbibliothek, Munich |
+|BSB-Ink||	_Bayerische Staatsbibliothek Inkunabelkatalog_, 6 vols (Wiesbaden 1988–2005) |
 | Bursill-Hall, <i>Census</i> | | G. L. Bursill-Hall, <i>A Census of Medieval Latin Grammatical Manuscripts</i> (Stuttgart, 1981) |
+|Bursill-Hall, ‘Iohannes de Garlandia’ 	||G. L. Bursill-Hall, ‘Iohannes de Garlandia—forgotten grammarian and the manuscript tradition’, _Historiographia linguistica_ 3 (1976) 155–77|
 | <i>CALMA</i> | | <i>Compendium Auctorum Latinorum Medii Aevi</i>, eds M. Lapidge et al., vol. 1– (Florence, 2000– )|
 | Cameron | | Angus Cameron, `A List of Old English Texts' in _A Plan for the Dictionary of Old English_, ed. R. Frank and A. Cameron (Toronto: University of Toronto Press, 1973), pp. 25-306; online: https://tapor.library.utoronto.ca/doe/#listoftext | 
 | CBMLC | | Corpus of British Medieval Library Catalogues |
